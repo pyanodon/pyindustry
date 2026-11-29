@@ -4,6 +4,7 @@ Date: ???
   Changes:
     - Made bots tall
     - Updated RU locale (thanks, Astorin!)
+    - Updated Ukrainian translation
 ---------------------------------------------------------------------------------------------------
 Version: 3.1.6
 Date: 2026-10-06
