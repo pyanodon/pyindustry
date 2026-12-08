@@ -102,7 +102,8 @@ ENTITY {
                 frame_count = 50,
                 animation_speed = 0.4,
                 shift = util.by_pixel(0, -48),
-                scale = 0.5
+                scale = 0.5,
+                allow_reducing_frames = true
             },
             {
                 filename = "__pyindustrygraphics__/graphics/entity/py-roboport-mk02/l.png",
@@ -113,7 +114,8 @@ ENTITY {
                 animation_speed = 0.4,
                 draw_as_glow = true,
                 shift = util.by_pixel(0, -96),
-                scale = 0.5
+                scale = 0.5,
+                allow_reducing_frames = true
             },
             {
                 filename = "__pyindustrygraphics__/graphics/entity/py-roboport-mk02/sh.png",
@@ -124,7 +126,8 @@ ENTITY {
                 animation_speed = 0.4,
                 draw_as_shadow = true,
                 shift = util.by_pixel(102, 0),
-                scale = 0.5
+                scale = 0.5,
+                allow_reducing_frames = true
             }
         }
     },

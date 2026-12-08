@@ -68,6 +68,7 @@ ENTITY {
                     line_length = 10,
                     shift = util.by_pixel(0, -48),
                     animation_speed = 0.6,
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyindustrygraphics__/graphics/entity/barrel-machine/ao.png",
@@ -77,6 +78,7 @@ ENTITY {
                     line_length = 10,
                     shift = util.by_pixel(0, -32),
                     animation_speed = 0.6,
+                    allow_reducing_frames = true
                 },
                 {
                     filename = "__pyindustrygraphics__/graphics/entity/barrel-machine/sh.png",
