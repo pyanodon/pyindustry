@@ -68,7 +68,8 @@ ENTITY {
             line_length = 10,
             frame_count = 70,
             shift = util.by_pixel(16, -64),
-            animation_speed = 0.3
+            animation_speed = 0.3,
+            allow_reducing_frames = true
         },
         charge_cooldown = 30,
         charge_light = {intensity = 0.7, size = 7, color = {r = 0.219, g = 0.835, b = 0.188}},
@@ -79,7 +80,8 @@ ENTITY {
             line_length = 9,
             frame_count = 36,
             shift = util.by_pixel(16, -64),
-            animation_speed = 0.3
+            animation_speed = 0.3,
+            allow_reducing_frames = true
         },
         discharge_cooldown = 60,
         discharge_light = {intensity = 0.7, size = 7, color = {r = 0.862, g = 0.117, b = 0.117}},
