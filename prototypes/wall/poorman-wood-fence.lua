@@ -1,17 +1,17 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "poorman-wood-fence",
     categories = {"crafting"},
     enabled = true,
     ingredients = {
-        {type = "item", name = "wood", amount = 3}
+        {type = "item", name = "wood", amount = 3},
     },
     results = {
-        {type = "item", name = "poorman-wood-fence", amount = 1}
-    }
+        {type = "item", name = "poorman-wood-fence", amount = 1},
+    },
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "poorman-wood-fence",
     icon = "__pyindustrygraphics__/graphics/icons/poorman-wood-fence.png",
@@ -20,10 +20,10 @@ ITEM {
     subgroup = "py-walls",
     order = "z",
     place_result = "poorman-wood-fence",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ENTITY {
+ENTITY{
     type = "wall",
     name = "poorman-wood-fence",
     icon = "__pyindustrygraphics__/graphics/icons/poorman-wood-fence.png",
@@ -44,33 +44,33 @@ ENTITY {
         filename = "__base__/graphics/entity/wall/wall-diode-green.png",
         width = 21,
         height = 22,
-        shift = {0, -0.78125}
+        shift = {0, -0.78125},
     },
     wall_diode_green_light = {
         minimum_darkness = 0.3,
         color = {g = 1},
         shift = {0, -0.78125},
         size = 1,
-        intensity = 0.3
+        intensity = 0.3,
     },
     wall_diode_red = {
         filename = "__base__/graphics/entity/wall/wall-diode-red.png",
         width = 21,
         height = 22,
-        shift = {0, -0.78125}
+        shift = {0, -0.78125},
     },
     wall_diode_red_light = {
         minimum_darkness = 0.3,
         color = {r = 1},
         shift = {0, -0.78125},
         size = 1,
-        intensity = 0.3
+        intensity = 0.3,
     },
     resistances = {
         {type = "physical",  decrease = 5, percent = 30},
         {type = "explosion", decrease = 2, percent = 30},
         {type = "fire",      percent = 10},
-        {type = "acid",      percent = 10}
+        {type = "acid",      percent = 10},
     },
     pictures = {
         single = {
@@ -79,8 +79,8 @@ ENTITY {
                 priority = "extra-high",
                 width = 32,
                 height = 40,
-                shift = {0, -0.2}
-            }
+                shift = {0, -0.2},
+            },
         },
         straight_vertical = {
             {
@@ -88,8 +88,8 @@ ENTITY {
                 priority = "extra-high",
                 width = 32,
                 height = 45,
-                shift = {0, -0.2}
-            }
+                shift = {0, -0.2},
+            },
         },
         straight_horizontal = {
             {
@@ -97,15 +97,15 @@ ENTITY {
                 priority = "extra-high",
                 width = 32,
                 height = 40,
-                shift = {0, -0.2}
+                shift = {0, -0.2},
             },
             {
                 filename = "__pyindustrygraphics__/graphics/walls/poorman-wood-fence/horizontal-1.png",
                 priority = "extra-high",
                 width = 32,
                 height = 40,
-                shift = {0, -0.2}
-            }
+                shift = {0, -0.2},
+            },
         },
         corner_right_down = {
             {
@@ -113,8 +113,8 @@ ENTITY {
                 priority = "extra-high",
                 width = 32,
                 height = 40,
-                shift = {0, -0.2}
-            }
+                shift = {0, -0.2},
+            },
         },
         corner_left_down = {
             {
@@ -122,8 +122,8 @@ ENTITY {
                 priority = "extra-high",
                 width = 32,
                 height = 40,
-                shift = {0, -0.19}
-            }
+                shift = {0, -0.19},
+            },
         },
         t_up = {
             {
@@ -131,8 +131,8 @@ ENTITY {
                 priority = "extra-high",
                 width = 32,
                 height = 45,
-                shift = {0, -0.2}
-            }
+                shift = {0, -0.2},
+            },
         },
         ending_right = {
             {
@@ -140,8 +140,8 @@ ENTITY {
                 priority = "extra-high",
                 width = 32,
                 height = 40,
-                shift = {0, -0.2}
-            }
+                shift = {0, -0.2},
+            },
         },
         ending_left = {
             {
@@ -149,8 +149,8 @@ ENTITY {
                 priority = "extra-high",
                 width = 32,
                 height = 38,
-                shift = {0, -0.2}
-            }
-        }
-    }
+                shift = {0, -0.2},
+            },
+        },
+    },
 }

@@ -1,8 +1,8 @@
 {
-    "entity": [
-        [
-            "py-check-valve",
-            "py-check-valve-legacy"
-        ]
+  "entity": [
+    [
+      "py-check-valve",
+      "py-check-valve-legacy"
     ]
+  ]
 }

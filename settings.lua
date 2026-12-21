@@ -1,4 +1,4 @@
-data:extend {
+data:extend{
     {
         type = "bool-setting",
         name = "py-tank-adjust",
@@ -18,6 +18,6 @@ data:extend {
         name = "py-show-voiding-in-stats",
         setting_type = "startup",
         default_value = true,
-        order = "g"
-    }
+        order = "g",
+    },
 }

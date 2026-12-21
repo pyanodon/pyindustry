@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-roboport-mk01",
     energy_required = 0.5,
@@ -7,14 +7,14 @@ RECIPE {
         {type = "item", name = "steel-plate",        amount = 20},
         {type = "item", name = "iron-plate",         amount = 15},
         {type = "item", name = "iron-gear-wheel",    amount = 20},
-        {type = "item", name = "electronic-circuit", amount = 5}
+        {type = "item", name = "electronic-circuit", amount = 5},
     },
     results = {
-        {type = "item", name = "py-roboport-mk01", amount = 1}
-    }
+        {type = "item", name = "py-roboport-mk01", amount = 1},
+    },
 }:add_unlock("construction-robotics")
 
-ITEM {
+ITEM{
     type = "item",
     name = "py-roboport-mk01",
     icon = "__pyindustrygraphics__/graphics/icons/py-roboport-mk01.png",
@@ -23,10 +23,10 @@ ITEM {
     subgroup = "py-stations",
     order = "a",
     place_result = "py-roboport-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "roboport",
     name = "py-roboport-mk01",
     icon = "__pyindustrygraphics__/graphics/icons/py-roboport-mk01.png",
@@ -41,19 +41,19 @@ ENTITY {
     resistances = {
         {
             type = "fire",
-            percent = 60
+            percent = 60,
         },
         {
             type = "impact",
-            percent = 30
-        }
+            percent = 30,
+        },
     },
     dying_explosion = "medium-explosion",
     energy_source = {
         type = "electric",
         usage_priority = "secondary-input",
         input_flow_limit = "5MW",
-        buffer_capacity = "300MJ"
+        buffer_capacity = "300MJ",
     },
     recharge_minimum = "60MJ",
     energy_usage = "50kW",
@@ -79,7 +79,7 @@ ENTITY {
                 width = 192,
                 height = 224,
                 shift = util.by_pixel(0, 0),
-                scale = 0.5
+                scale = 0.5,
             },
             {
                 filename = "__pyindustrygraphics__/graphics/entity/py-roboport-mk01/shadow.png",
@@ -87,9 +87,9 @@ ENTITY {
                 height = 160,
                 draw_as_shadow = true,
                 shift = util.by_pixel(8, 15),
-                scale = 0.5
-            }
-        }
+                scale = 0.5,
+            },
+        },
     },
     base_patch = {
         filename = "__pyindustrygraphics__/graphics/entity/py-roboport-mk01/patch.png",
@@ -97,7 +97,7 @@ ENTITY {
         width = 128,
         height = 128,
         shift = util.by_pixel(0, -8),
-        scale = 0.5
+        scale = 0.5,
     },
     base_animation = {
         filename = "__pyindustrygraphics__/graphics/entity/py-roboport-mk01/anim.png",
@@ -107,7 +107,7 @@ ENTITY {
         frame_count = 2,
         animation_speed = 0.1,
         shift = util.by_pixel(28, -7),
-        scale = 0.5
+        scale = 0.5,
     },
     door_animation_up = {
         filename = "__pyindustrygraphics__/graphics/entity/py-roboport-mk01/door-up.png",
@@ -116,7 +116,7 @@ ENTITY {
         height = 64,
         frame_count = 16,
         shift = util.by_pixel(0, -40),
-        scale = 0.5
+        scale = 0.5,
     },
     door_animation_down = {
         filename = "__pyindustrygraphics__/graphics/entity/py-roboport-mk01/door-down.png",
@@ -125,7 +125,7 @@ ENTITY {
         height = 64,
         frame_count = 16,
         shift = util.by_pixel(0, -24),
-        scale = 0.5
+        scale = 0.5,
     },
     recharging_animation = {
         filename = "__pyindustrygraphics__/graphics/entity/py-roboport-mk01/effect.png",
@@ -135,13 +135,13 @@ ENTITY {
         frame_count = 16,
         shift = util.by_pixel(-1, -21),
         scale = 0.5,
-        animation_speed = 0.5
+        animation_speed = 0.5,
     },
     impact_category = "metal-large",
     working_sound = {
-        sound = {filename = "__base__/sound/roboport-working.ogg", volume = 0.6, audible_distance_modifier = 0.5,},
+        sound = {filename = "__base__/sound/roboport-working.ogg", volume = 0.6, audible_distance_modifier = 0.5},
         max_sounds_per_prototype = 3,
-        probability = 1 / (5 * 60) -- average pause between the sound is 5 seconds
+        probability = 1 / (5 * 60), -- average pause between the sound is 5 seconds
     },
     recharging_light = {intensity = 0.4, size = 5, color = {r = 1.0, g = 1.0, b = 1.0}},
     request_to_open_door_timeout = 15,
@@ -151,19 +151,19 @@ ENTITY {
     open_door_trigger_effect = {
         {
             type = "play-sound",
-            sound = {filename = "__base__/sound/roboport-door.ogg", volume = 0.4}
-        }
+            sound = {filename = "__base__/sound/roboport-door.ogg", volume = 0.4},
+        },
     },
     close_door_trigger_effect = {
         {
             type = "play-sound",
-            sound = {filename = "__base__/sound/roboport-door.ogg", volume = 0.4}
-        }
+            sound = {filename = "__base__/sound/roboport-door.ogg", volume = 0.4},
+        },
     },
     circuit_connector = circuit_connector_definitions["py-roboport-mk1"],
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     default_available_logistic_output_signal = {type = "virtual", name = "signal-X"},
     default_total_logistic_output_signal = {type = "virtual", name = "signal-Y"},
     default_available_construction_output_signal = {type = "virtual", name = "signal-Z"},
-    default_total_construction_output_signal = {type = "virtual", name = "signal-T"}
+    default_total_construction_output_signal = {type = "virtual", name = "signal-T"},
 }

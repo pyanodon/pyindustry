@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "railway",
     icon = "__pyindustrygraphics__/graphics/technology/railway-mk01.png",
@@ -11,15 +11,15 @@ TECHNOLOGY {
         ingredients = {
             {"automation-science-pack", 1},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 RECIPE("iron-stick"):remove_unlock("railway")
 
 if mods["pycoalprocessing"] then
     TECHNOLOGY("railway"):add_prereq("wood-processing"):remove_prereq("steel-processing")
 
-    TECHNOLOGY {
+    TECHNOLOGY{
         type = "technology",
         name = "railway-mk02",
         icon = "__pyindustrygraphics__/graphics/technology/railway-mk02.png",
@@ -33,13 +33,13 @@ if mods["pycoalprocessing"] then
                 {"automation-science-pack", 1},
                 {"logistic-science-pack",   1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     }
 end
 
 if mods["pyhightech"] then
-    TECHNOLOGY {
+    TECHNOLOGY{
         type = "technology",
         name = "railway-mk03",
         icon = "__pyindustrygraphics__/graphics/technology/railway-mk03.png",
@@ -52,15 +52,15 @@ if mods["pyhightech"] then
             ingredients = {
                 {"automation-science-pack", 1},
                 {"logistic-science-pack",   1},
-                {"chemical-science-pack",   1}
+                {"chemical-science-pack",   1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     }
 end
 
 if mods["pyalternativeenergy"] then
-    TECHNOLOGY {
+    TECHNOLOGY{
         type = "technology",
         name = "railway-mk04",
         icon = "__pyindustrygraphics__/graphics/technology/railway-mk04.png",
@@ -77,7 +77,7 @@ if mods["pyalternativeenergy"] then
                 {"chemical-science-pack",   1},
                 {"production-science-pack", 1},
             },
-            time = 45
-        }
+            time = 45,
+        },
     }
 end

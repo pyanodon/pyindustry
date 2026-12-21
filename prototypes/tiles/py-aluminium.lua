@@ -1,24 +1,24 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-aluminium",
     categories = {"crafting"},
     enabled = false,
     ingredients = {
         {type = "item", name = "copper-plate", amount = 2},
-        {type = "item", name = "iron-stick",   amount = 1}
+        {type = "item", name = "iron-stick",   amount = 1},
     },
     results = {
-        {type = "item", name = "py-aluminium", amount = 1}
+        {type = "item", name = "py-aluminium", amount = 1},
     },
     requester_paste_multiplier = 4,
-    energy_required = 3
+    energy_required = 3,
 }:add_unlock("py-asphalt-mk02"):replace_ingredient("iron-stick", "solder"):replace_ingredient("copper-plate", "aluminium-plate")
 
 if mods.pyrawores then
     RECIPE("py-aluminium"):add_ingredient{type = "item", name = "graphite", amount = 1}:replace_category("crafting", "eaf"):set_result_amount("py-aluminium", 2)
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "py-aluminium",
     icon = "__pyindustrygraphics__/graphics/icons/py-aluminium.png",
@@ -27,10 +27,10 @@ ITEM {
     subgroup = "py-tiles",
     order = "a-aluminium-oxide",
     stack_size = 1000,
-    place_as_tile = {result = "py-aluminium", condition_size = 1, condition = {layers = {water_tile = true}}}
+    place_as_tile = {result = "py-aluminium", condition_size = 1, condition = {layers = {water_tile = true}}},
 }
 
-TILE {
+TILE{
     type = "tile",
     name = "py-aluminium",
     needs_correction = false,
@@ -46,12 +46,12 @@ TILE {
     absorptions_per_second = {pollution = 0},
     vehicle_friction_modifier = 0.6,
     variants = {
-        transition = table.deepcopy(TILE("concrete").variants--[[@as data.TileTransitionsVariants]].transition),
+        transition = table.deepcopy(TILE("concrete").variants --[[@as data.TileTransitionsVariants]].transition),
         material_background =
         {
             picture = "__pyindustrygraphics__/graphics/tiles/py-aluminium/py-aluminium.png",
             count = 4,
-            scale = 0.5
-        }
-    }
+            scale = 0.5,
+        },
+    },
 }

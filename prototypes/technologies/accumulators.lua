@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "py-accumulator-mk01",
     icon = "__pyindustrygraphics__/graphics/technology/accumulator-mk02.png",
@@ -12,13 +12,13 @@ TECHNOLOGY {
             {"logistic-science-pack",   2},
             {"chemical-science-pack",   1},
         },
-        time = 60
+        time = 60,
     },
-    order = "c-a"
+    order = "c-a",
 }
 
 
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "py-accumulator-mk02",
     icon = "__pyindustrygraphics__/graphics/technology/accumulator-mk03.png",
@@ -33,14 +33,14 @@ TECHNOLOGY {
             {"chemical-science-pack",   2},
             {"production-science-pack", 1},
         },
-        time = 60
+        time = 60,
     },
     order = "c-k-a",
-    upgrade = true
+    upgrade = true,
 }
 
 if mods["pyalternativeenergy"] then
-    TECHNOLOGY {
+    TECHNOLOGY{
         type = "technology",
         name = "py-accumulator-mk03",
         icon = "__pyindustrygraphics__/graphics/technology/accumulator-mk04.png",
@@ -57,9 +57,9 @@ if mods["pyalternativeenergy"] then
                 {"production-science-pack", 1},
                 {"utility-science-pack",    1},
             },
-            time = 60
+            time = 60,
         },
         order = "c-k-a",
-        upgrade = true
+        upgrade = true,
     }
 end

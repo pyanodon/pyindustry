@@ -1,24 +1,24 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-coal-tile",
     categories = {"crafting"},
     enabled = false,
     ingredients = {
         {type = "item", name = "coal", amount = 2}, --ash, 2
-        {type = "item", name = "wood", amount = 10} --tailings-dust, 10,
+        {type = "item", name = "wood", amount = 10}, --tailings-dust, 10,
     },
     results = {
-        {type = "item", name = "py-coal-tile", amount = 1}
+        {type = "item", name = "py-coal-tile", amount = 1},
     },
     requester_paste_multiplier = 4,
-    energy_required = 3
+    energy_required = 3,
 }:add_unlock("py-asphalt"):replace_ingredient("coal", "ash"):replace_ingredient("wood", "tailings-dust")
 
 if mods.pypetroleumhandling then
-    RECIPE("py-coal-tile"):add_ingredient {type = "fluid", name = "medium-distillate", amount = 20}:replace_category("crafting-with-fluid", "reformer"):set_result_amount("py-coal-tile", 2)
+    RECIPE("py-coal-tile"):add_ingredient{type = "fluid", name = "medium-distillate", amount = 20}:replace_category("crafting-with-fluid", "reformer"):set_result_amount("py-coal-tile", 2)
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "py-coal-tile",
     icon = "__base__/graphics/terrain/lab-tiles/lab-dark-1.png",
@@ -27,10 +27,10 @@ ITEM {
     subgroup = "py-tiles",
     order = "za",
     stack_size = 1000,
-    place_as_tile = {result = "py-coal-tile", condition_size = 1, condition = {layers = {water_tile = true}}}
+    place_as_tile = {result = "py-coal-tile", condition_size = 1, condition = {layers = {water_tile = true}}},
 }
 
-TILE {
+TILE{
     type = "tile",
     name = "py-coal-tile",
     needs_correction = false,
@@ -45,37 +45,37 @@ TILE {
         material_background = {
             picture = "__pyindustrygraphics__/graphics/tiles/py-coal-tile/py-coal-tile.png",
             count = 8,
-            scale = 0.5
+            scale = 0.5,
         },
         transition = {
             mask_layout = {
                 inner_corner = {
                     spritesheet = "__pyindustrygraphics__/graphics/tiles/py-coal-tile/py-coal-tile-inner-corner-mask.png",
                     count = 8,
-                    scale = 0.5
+                    scale = 0.5,
                 },
                 outer_corner = {
                     spritesheet = "__pyindustrygraphics__/graphics/tiles/py-coal-tile/py-coal-tile-outer-corner-mask.png",
                     count = 8,
-                    scale = 0.5
+                    scale = 0.5,
                 },
                 side = {
                     spritesheet = "__pyindustrygraphics__/graphics/tiles/py-coal-tile/py-coal-tile-side-mask.png",
                     count = 8,
-                    scale = 0.5
+                    scale = 0.5,
                 },
                 u_transition = {
                     spritesheet = "__pyindustrygraphics__/graphics/tiles/py-coal-tile/py-coal-tile-u-mask.png",
                     count = 8,
-                    scale = 0.5
+                    scale = 0.5,
                 },
                 o_transition = {
                     spritesheet = "__pyindustrygraphics__/graphics/tiles/py-coal-tile/py-coal-tile-o-mask.png",
                     count = 4,
-                    scale = 0.5
-                }
-            }
-        }
+                    scale = 0.5,
+                },
+            },
+        },
     },
     walking_sound = table.deepcopy(data.raw.tile["grass-1"].walking_sound),
     map_color = {r = 50, g = 50, b = 50, a = 1},

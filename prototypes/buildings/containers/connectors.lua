@@ -9,7 +9,7 @@ function connectors.sprites(con_shift, shadow_shift)
             width = 27,
             height = 65,
             shift = con_shift,
-            scale = 0.5
+            scale = 0.5,
         },
         led_red = {
             filename = "__base__/graphics/entity/circuit-connector/ccm-universal-04i-red-LED-sequence.png",
@@ -19,7 +19,7 @@ function connectors.sprites(con_shift, shadow_shift)
             shift = red_green_shift,
             draw_as_glow = true,
             scale = 0.5,
-            line_length = 8
+            line_length = 8,
         },
         led_green = {
             filename = "__base__/graphics/entity/circuit-connector/ccm-universal-04h-green-LED-sequence.png",
@@ -29,7 +29,7 @@ function connectors.sprites(con_shift, shadow_shift)
             shift = red_green_shift,
             draw_as_glow = true,
             scale = 0.5,
-            line_length = 8
+            line_length = 8,
         },
         led_blue = {
             filename = "__base__/graphics/entity/circuit-connector/ccm-universal-04e-blue-LED-on-sequence.png",
@@ -39,7 +39,7 @@ function connectors.sprites(con_shift, shadow_shift)
             shift = blue_shift,
             draw_as_glow = true,
             scale = 0.5,
-            line_length = 8
+            line_length = 8,
         },
         led_blue_off = {
             filename = "__base__/graphics/entity/circuit-connector/ccm-universal-04f-blue-LED-off-sequence.png",
@@ -49,11 +49,11 @@ function connectors.sprites(con_shift, shadow_shift)
             shift = blue_shift,
             draw_as_glow = true,
             scale = 0.5,
-            line_length = 8
+            line_length = 8,
         },
         led_light = {
             intensity = 0.8,
-            size = 0.9
+            size = 0.9,
         },
         blue_led_light_offset = blue_shift,
         red_green_led_light_offset = red_green_shift,
@@ -64,8 +64,8 @@ function connectors.sprites(con_shift, shadow_shift)
             width = 27,
             height = 65,
             shift = shadow_shift or con_shift,
-            scale = 0.5
-        }
+            scale = 0.5,
+        },
     }
 end
 
@@ -77,12 +77,12 @@ function connectors.points(red_points)
     return {
         wire = {
             red = {rx, ry},
-            green = {gx, gy}
+            green = {gx, gy},
         },
         shadow = {
             red = {srx, sry},
-            green = {sgx, sgy}
-        }
+            green = {sgx, sgy},
+        },
     }
 end
 

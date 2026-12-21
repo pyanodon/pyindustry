@@ -5,7 +5,7 @@ local void_result = {
     name = data.raw.item["ash"] and "ash" or data.raw.item["coal"] and "coal" or nil,
     amount_min = 1,
     amount_max = 1,
-    independent_probability = 0.20
+    independent_probability = 0.20,
 }
 if not void_result.name then
     void_result = {type = "fluid", name = "water", amount = 0}
@@ -14,7 +14,7 @@ end
 local ignored = settings.startup["py-show-voiding-in-stats"].value and 0 or 1
 
 local function make_void_recipe(name, newicons, item, place_result)
-    RECIPE {
+    RECIPE{
         name = name,
         type = "recipe",
         localised_name = {"recipe-name.py-void", {"?", {"item-name." .. item}, {"entity-name." .. (place_result or item)}, ""}},
@@ -27,7 +27,7 @@ local function make_void_recipe(name, newicons, item, place_result)
         ingredients = {{type = "item", name = item, amount = 1, ignored_by_stats = ignored}},
         results = {void_result},
         subgroup = "py-void-items",
-        autotech_ignore = true
+        autotech_ignore = true,
     }
 end
 

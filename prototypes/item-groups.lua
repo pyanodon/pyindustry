@@ -1,131 +1,131 @@
-data:extend {
+data:extend{
     {
         type = "item-group",
         name = "py-industry",
         order = "t2",
         icon = "__pyindustrygraphics__/graphics/technology/item-group.png",
-        icon_size = 128
+        icon_size = 128,
     },
     {
         type = "item-subgroup",
         name = "py-industry",
         group = "py-industry",
-        order = "ba"
+        order = "ba",
     },
     {
         type = "item-subgroup",
         name = "py-electric",
         group = "logistics",
-        order = "dc"
+        order = "dc",
     },
     {
         type = "item-subgroup",
         name = "py-storage-tanks",
         group = "logistics",
-        order = "ad"
+        order = "ad",
     },
     {
         type = "item-subgroup",
         name = "py-pipes",
         group = "logistics",
-        order = "c"
+        order = "c",
     },
     {
         type = "item-subgroup",
         name = "py-walls",
         group = "combat",
-        order = "d"
+        order = "d",
     },
     {
         type = "item-subgroup",
         name = "py-containers-shed",
         group = "logistics",
-        order = "ga"
+        order = "ga",
     },
     {
         type = "item-subgroup",
         name = "py-containers-storehouse",
         group = "logistics",
-        order = "gb"
+        order = "gb",
     },
     {
         type = "item-subgroup",
         name = "py-containers-warehouse",
         group = "logistics",
-        order = "gc"
+        order = "gc",
     },
     {
         type = "item-subgroup",
         name = "py-containers-deposit",
         group = "logistics",
-        order = "gd"
+        order = "gd",
     },
     {
         type = "item-subgroup",
         name = "py-stations",
         group = "logistics",
-        order = "ge"
+        order = "ge",
     },
     {
         type = "item-subgroup",
         name = "py-robots",
         group = "logistics",
-        order = "gf"
+        order = "gf",
     },
     {
         type = "item-subgroup",
         name = "py-tiles",
         group = "logistics",
-        order = "tb"
+        order = "tb",
     },
     {
         type = "item-subgroup",
         name = "py-tiles-2",
         group = "logistics",
-        order = "tc"
+        order = "tc",
     },
     {
         type = "item-subgroup",
         name = "py-trains",
         group = "logistics",
-        order = "u"
+        order = "u",
     },
     {
         type = "item-subgroup",
         name = "py-battery-equipment",
         group = "combat",
-        order = "v1"
+        order = "v1",
     },
     {
         type = "item-subgroup",
         name = "py-generator-equipment",
         group = "combat",
-        order = "v3"
+        order = "v3",
     },
     {
         type = "item-subgroup",
         name = "py-void",
         group = "production",
-        order = "za"
+        order = "za",
     },
     {
         type = "item-subgroup",
         name = "py-void-items",
         group = "py-industry",
-        order = "zb"
+        order = "zb",
     },
     {
         type = "item-subgroup",
         name = "py-void-liquid",
         group = "py-industry",
-        order = "zc"
+        order = "zc",
     },
     {
         type = "item-subgroup",
         name = "py-void-gas",
         group = "py-industry",
-        order = "zd"
-    }
+        order = "zd",
+    },
 }
 
 data.raw["item"]["barrel"].subgroup = "barrel"

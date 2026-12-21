@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "py-asphalt",
     icon = "__pyindustrygraphics__/graphics/technology/tiles-mk01.png",
@@ -12,12 +12,12 @@ TECHNOLOGY {
             {"automation-science-pack", 1},
             {"logistic-science-pack",   1},
         },
-        time = 35
-    }
+        time = 35,
+    },
 }
 
 if mods["pyrawores"] then
-    TECHNOLOGY {
+    TECHNOLOGY{
         type = "technology",
         name = "py-asphalt-mk02",
         icon = "__pyindustrygraphics__/graphics/technology/tiles-mk02.png",
@@ -31,13 +31,13 @@ if mods["pyrawores"] then
                 {"automation-science-pack", 1},
                 {"logistic-science-pack",   1},
             },
-            time = 35
-        }
+            time = 35,
+        },
     }
 end
 
 if mods.pyalternativeenergy then
-    TECHNOLOGY {
+    TECHNOLOGY{
         type = "technology",
         name = "py-asphalt-mk03",
         icon = "__pyindustrygraphics__/graphics/technology/tiles-mk03.png",
@@ -53,7 +53,7 @@ if mods.pyalternativeenergy then
                 {"logistic-science-pack",   1},
                 {"military-science-pack",   1},
             },
-            time = 35
-        }
+            time = 35,
+        },
     }
 end

@@ -1,6 +1,6 @@
 local sounds = require "__base__/prototypes/entity/sounds"
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "mk02-fluid-wagon",
     energy_required = 0.5,
@@ -13,11 +13,11 @@ RECIPE {
         {type = "item", name = "iron-gear-wheel", amount = 100},
     },
     results = {
-        {type = "item", name = "mk02-fluid-wagon", amount = 1}
-    }
+        {type = "item", name = "mk02-fluid-wagon", amount = 1},
+    },
 }:add_unlock("railway-mk02")
 
-ITEM {
+ITEM{
     type = "item",
     name = "mk02-fluid-wagon",
     icon = "__pyindustrygraphics__/graphics/icons/mk02-fluid-wagon.png",
@@ -26,10 +26,10 @@ ITEM {
     subgroup = "py-trains",
     order = "bc",
     place_result = "mk02-fluid-wagon",
-    stack_size = 5
+    stack_size = 5,
 }
 
-ENTITY {
+ENTITY{
     type = "fluid-wagon",
     name = "mk02-fluid-wagon",
     icon = "__pyindustrygraphics__/graphics/icons/mk02-fluid-wagon.png",
@@ -65,28 +65,28 @@ ENTITY {
         {
             type = "fire",
             decrease = 15,
-            percent = 90
+            percent = 90,
         },
         {
             type = "physical",
             decrease = 15,
-            percent = 20
+            percent = 20,
         },
         {
             type = "impact",
             decrease = 50,
-            percent = 40
+            percent = 40,
         },
         {
             type = "explosion",
             decrease = 15,
-            percent = 30
+            percent = 30,
         },
         {
             type = "acid",
             decrease = 3,
-            percent = 90
-        }
+            percent = 90,
+        },
     },
     --back_light = rolling_stock_back_light(),
     stand_by_light = {
@@ -96,7 +96,7 @@ ENTITY {
             shift = {-0.6, -3.5},
             size = 2,
             intensity = 0.5,
-            add_perspective = true
+            add_perspective = true,
         },
         {
             minimum_darkness = 0.3,
@@ -104,8 +104,8 @@ ENTITY {
             shift = {0.6, -3.5},
             size = 2,
             intensity = 0.5,
-            add_perspective = true
-        }
+            add_perspective = true,
+        },
     },
     color = {r = 1, g = 0.0, b = 0.0},
     pictures =
@@ -136,7 +136,7 @@ ENTITY {
                     line_length = 7,
                     lines_per_file = 5,
                     shift = util.by_pixel(0, -24),
-                    scale = 0.5
+                    scale = 0.5,
                 },
                 {
                     priority = "very-low",
@@ -164,7 +164,7 @@ ENTITY {
                     line_length = 7,
                     lines_per_file = 5,
                     shift = util.by_pixel(0, -24),
-                    scale = 0.5
+                    scale = 0.5,
                 },
                 {
                     priority = "very-low",
@@ -190,28 +190,28 @@ ENTITY {
                     line_length = 7,
                     lines_per_file = 5,
                     shift = util.by_pixel(32, 0),
-                }
-            }
-        }
+                },
+            },
+        },
     },
     minimap_representation =
     {
         filename = "__pyindustrygraphics__/graphics/entity/mk02-train/fluid-wagon/icon-map.png",
         flags = {"icon"},
         size = {20, 44},
-        scale = 0.4
+        scale = 0.4,
     },
     selected_minimap_representation =
     {
         filename = "__pyindustrygraphics__/graphics/entity/mk02-train/fluid-wagon/icon-map-selected.png",
         flags = {"icon"},
         size = {20, 44},
-        scale = 0.4
+        scale = 0.4,
     },
     --wheels = standard_train_wheels,
     drive_over_tie_trigger = {
         type = "play-sound",
-        sound = sound_variations("__base__/sound/train-tie", 6, 0.4, {volume_multiplier("main-menu", 2.4), volume_multiplier("driving", 1.3)})
+        sound = sound_variations("__base__/sound/train-tie", 6, 0.4, {volume_multiplier("main-menu", 2.4), volume_multiplier("driving", 1.3)}),
     },
     tie_distance = 30,
     open_sound = sounds.cargo_wagon_open,
@@ -227,9 +227,9 @@ ENTITY {
             height = 52,
             shift = util.by_pixel(0, 40),
             variation_count = 1,
-            scale = 5
+            scale = 5,
         },
         rotate = true,
-        orientation_to_variation = false
+        orientation_to_variation = false,
     },
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-gas-vent",
     energy_required = 0.5,
@@ -6,14 +6,14 @@ RECIPE {
     ingredients = {
         {type = "item", name = "iron-plate",  amount = 20},
         {type = "item", name = "pipe",        amount = 15},
-        {type = "item", name = "stone-brick", amount = 5}
+        {type = "item", name = "stone-brick", amount = 5},
     },
     results = {
-        {type = "item", name = "py-gas-vent", amount = 1}
-    }
+        {type = "item", name = "py-gas-vent", amount = 1},
+    },
 }
 
-ITEM {
+ITEM{
     type = "item",
     name = "py-gas-vent",
     icon = "__pyindustrygraphics__/graphics/icons/py-gas-vent.png",
@@ -22,10 +22,10 @@ ITEM {
     subgroup = "py-void",
     order = "a",
     place_result = "py-gas-vent",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "furnace",
     name = "py-gas-vent",
     icon = "__pyindustrygraphics__/graphics/icons/py-gas-vent.png",
@@ -50,16 +50,16 @@ ENTITY {
     resistances = {
         {
             type = "fire",
-            percent = 90
+            percent = 90,
         },
         {
             type = "explosion",
-            percent = 30
+            percent = 30,
         },
         {
             type = "impact",
-            percent = 30
-        }
+            percent = 30,
+        },
     },
     collision_box = {{-0.2, -0.2}, {0.2, 0.2}},
     selection_box = {{-0.5, -0.5}, {0.5, 0.5}},
@@ -68,7 +68,7 @@ ENTITY {
     crafting_speed = 2,
     energy_source = {type = "void"},
     graphics_set = {
-        animation = _G.make_4way_animation_from_spritesheet {
+        animation = _G.make_4way_animation_from_spritesheet{
             layers = {
                 {
                     filename = "__pyindustrygraphics__/graphics/entity/py-gas-vent/py-gas-vent.png",
@@ -77,7 +77,7 @@ ENTITY {
                     height = 352,
                     frame_count = 1,
                     shift = util.by_pixel(0, -72),
-                    scale = 0.5
+                    scale = 0.5,
                 },
                 {
                     filename = "__pyindustrygraphics__/graphics/entity/py-gas-vent/shadow.png",
@@ -87,9 +87,9 @@ ENTITY {
                     frame_count = 1,
                     draw_as_shadow = true,
                     shift = {1.3, -0.0},
-                    scale = 0.5
-                }
-            }
+                    scale = 0.5,
+                },
+            },
         },
     },
     fluid_boxes = {
@@ -98,7 +98,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, nil, nil, nil),
             pipe_covers = py.pipe_covers(true, true, true, true),
             volume = 100000,
-            pipe_connections = {{flow_direction = "input", position = {0.0, 0.0}, direction = defines.direction.east}}
+            pipe_connections = {{flow_direction = "input", position = {0.0, 0.0}, direction = defines.direction.east}},
         },
     },
     fast_replaceable_group = "py-gas-vent",

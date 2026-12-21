@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "barrel-machine-mk01",
     energy_required = 0.5,
@@ -9,14 +9,14 @@ RECIPE {
         {type = "item", name = "iron-gear-wheel",    amount = 20},
         {type = "item", name = "steam-engine",       amount = 1},
         {type = "item", name = "iron-plate",         amount = 20},
-        {type = "item", name = "electronic-circuit", amount = 2}
+        {type = "item", name = "electronic-circuit", amount = 2},
     },
     results = {
-        {type = "item", name = "barrel-machine-mk01", amount = 1}
-    }
+        {type = "item", name = "barrel-machine-mk01", amount = 1},
+    },
 }:add_unlock("fluid-handling")
 
-ITEM {
+ITEM{
     type = "item",
     name = "barrel-machine-mk01",
     icon = "__pyindustrygraphics__/graphics/icons/barrel-machine.png",
@@ -25,10 +25,10 @@ ITEM {
     subgroup = "py-pipes",
     order = "a",
     place_result = "barrel-machine-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "furnace",
     name = "barrel-machine-mk01",
     icon = "__pyindustrygraphics__/graphics/icons/barrel-machine.png",
@@ -52,7 +52,7 @@ ENTITY {
         type = "electric",
         usage_priority = "secondary-input",
         emissions_per_minute = {
-            pollution = 1
+            pollution = 1,
         },
     },
     energy_usage = "200kW",
@@ -68,7 +68,7 @@ ENTITY {
                     line_length = 10,
                     shift = util.by_pixel(0, -48),
                     animation_speed = 0.6,
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyindustrygraphics__/graphics/entity/barrel-machine/ao.png",
@@ -78,7 +78,7 @@ ENTITY {
                     line_length = 10,
                     shift = util.by_pixel(0, -32),
                     animation_speed = 0.6,
-                    allow_reducing_frames = true
+                    allow_reducing_frames = true,
                 },
                 {
                     filename = "__pyindustrygraphics__/graphics/entity/barrel-machine/sh.png",
@@ -91,7 +91,7 @@ ENTITY {
                     shift = util.by_pixel(16, 16),
                     animation_speed = 0.6,
                 },
-            }
+            },
         },
     },
     fluid_boxes = {
@@ -101,14 +101,14 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 1000,
-            pipe_connections = {{flow_direction = "input", position = {-1.0, -1.0}, direction = defines.direction.north}}
+            pipe_connections = {{flow_direction = "input", position = {-1.0, -1.0}, direction = defines.direction.north}},
         },
         {
             production_type = "output",
             pipe_picture = py.pipe_pictures("assembling-machine-2", nil, {0.0, -0.75}, nil, nil),
             pipe_covers = py.pipe_covers(false, true, true, true),
             volume = 1000,
-            pipe_connections = {{flow_direction = "output", position = {1.0, 1.0}, direction = defines.direction.south}}
+            pipe_connections = {{flow_direction = "output", position = {1.0, 1.0}, direction = defines.direction.south}},
         },
     },
     impact_category = "metal-large",
@@ -119,10 +119,10 @@ ENTITY {
             {
                 filename = "__base__/sound/assembling-machine-t2-1.ogg",
                 volume = 0.55,
-            }
+            },
         },
         fade_in_ticks = 4,
-        fade_out_ticks = 20
+        fade_out_ticks = 20,
     },
     circuit_wire_max_distance = 9,
     circuit_connector = circuit_connector_definitions["barrel-machine"],

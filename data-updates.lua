@@ -45,15 +45,15 @@ if mods.pyrawores then
 end
 
 for f, _ in pairs(data.raw.fluid) do
-    for i, recipe_name in pairs {
+    for i, recipe_name in pairs{
         "empty-" .. f .. "-canister",
         "empty-" .. f .. "-barrel",
         "fill-" .. f .. "-canister",
-        f .. "-barrel"
+        f .. "-barrel",
     } do
         local recipe = data.raw.recipe[recipe_name] and RECIPE(recipe_name)
         if recipe ~= nil then
-            RECIPE(recipe_name):set_fields {hide_from_player_crafting = true, hide_from_stats = true}
+            RECIPE(recipe_name):set_fields{hide_from_player_crafting = true, hide_from_stats = true}
             -- This is backwards, I blame king
             if recipe_name:match("^empty") then
                 recipe.categories = {"py-barreling"}

@@ -2,19 +2,19 @@ data.raw.fluid["petroleum-gas"].gas_temperature = 20
 
 if not mods["boblogistics"] then
     --Remove base robots
-    RECIPE("construction-robot"):remove_unlock("construction-robotics"):set_fields {hidden = true}
-    RECIPE("logistic-robot"):remove_unlock("logistic-robotics"):set_fields {hidden = true}
-    RECIPE("flying-robot-frame"):remove_unlock("robotics"):set_fields {hidden = true}
-    RECIPE("roboport"):remove_unlock("logistic-robotics"):remove_unlock("construction-robotics"):set_fields {hidden = true}
+    RECIPE("construction-robot"):remove_unlock("construction-robotics"):set_fields{hidden = true}
+    RECIPE("logistic-robot"):remove_unlock("logistic-robotics"):set_fields{hidden = true}
+    RECIPE("flying-robot-frame"):remove_unlock("robotics"):set_fields{hidden = true}
+    RECIPE("roboport"):remove_unlock("logistic-robotics"):remove_unlock("construction-robotics"):set_fields{hidden = true}
 
-    ITEM("construction-robot"):set_fields {hidden = true}
-    ITEM("logistic-robot"):set_fields {hidden = true}
-    ITEM("flying-robot-frame"):set_fields {hidden = true}
-    ITEM("roboport"):set_fields {hidden = true}
+    ITEM("construction-robot"):set_fields{hidden = true}
+    ITEM("logistic-robot"):set_fields{hidden = true}
+    ITEM("flying-robot-frame"):set_fields{hidden = true}
+    ITEM("roboport"):set_fields{hidden = true}
 
-    ENTITY("construction-robot"):set_fields {hidden = true}
-    ENTITY("logistic-robot"):set_fields {hidden = true}
-    ENTITY("roboport"):set_fields {hidden = true}
+    ENTITY("construction-robot"):set_fields{hidden = true}
+    ENTITY("logistic-robot"):set_fields{hidden = true}
+    ENTITY("roboport"):set_fields{hidden = true}
 
     -- remove roboport animations to save VRAM
     ENTITY("roboport").base = nil
@@ -34,7 +34,7 @@ if not mods["boblogistics"] then
     end
 
     if not mods["pycoalprocessing"] then
-        RECIPE("utility-science-pack"):remove_ingredient("flying-robot-frame"):add_ingredient {type = "item", name = "electric-engine-unit", amount = 2}:add_ingredient {type = "item", name = "battery", amount = 3}
+        RECIPE("utility-science-pack"):remove_ingredient("flying-robot-frame"):add_ingredient{type = "item", name = "electric-engine-unit", amount = 2}:add_ingredient{type = "item", name = "battery", amount = 3}
     end
 end
 
@@ -53,7 +53,7 @@ RECIPE("active-provider-chest"):remove_ingredient("advanced-circuit")
 RECIPE("buffer-chest"):remove_ingredient("advanced-circuit")
 RECIPE("requester-chest"):remove_ingredient("advanced-circuit")
 
-RECIPE("locomotive"):remove_ingredient("engine-unit"):add_ingredient {type = "item", name = "pipe", amount = 20}:add_ingredient {type = "item", name = "steam-engine", amount = 2}:add_ingredient {type = "item", name = "iron-gear-wheel", amount = 20}:subgroup_order("py-trains", "a")
+RECIPE("locomotive"):remove_ingredient("engine-unit"):add_ingredient{type = "item", name = "pipe", amount = 20}:add_ingredient{type = "item", name = "steam-engine", amount = 2}:add_ingredient{type = "item", name = "iron-gear-wheel", amount = 20}:subgroup_order("py-trains", "a")
 RECIPE("cargo-wagon"):subgroup_order("py-trains", "ab")
 RECIPE("fluid-wagon"):subgroup_order("py-trains", "ac")
 ENTITY("locomotive").fast_replaceable_group = "locomotive"
@@ -63,7 +63,7 @@ ENTITY("fluid-wagon").fast_replaceable_group = "fluid-wagon"
 TECHNOLOGY("fluid-wagon"):remove_pack("logistic-science-pack")
 TECHNOLOGY("automated-rail-transportation"):remove_pack("logistic-science-pack")
 
-RECIPE("accumulator"):add_ingredient {type = "item", name = "electronic-circuit", amount = 2}
+RECIPE("accumulator"):add_ingredient{type = "item", name = "electronic-circuit", amount = 2}
 RECIPE("rocket-silo"):replace_ingredient("pipe", "niobium-pipe")
 TECHNOLOGY("electric-energy-accumulators"):set("icon", "__pyindustrygraphics__/graphics/technology/accumulator-mk01.png")
 TECHNOLOGY("electric-energy-accumulators"):set("icon_size", 128)
@@ -95,8 +95,8 @@ data.raw["item-subgroup"]["transport"].group = "combat"
 
 data.raw.item["steel-chest"].subgroup = "logistic-network"
 
-ITEM("stone-brick"):set_fields {stack_size = 1000}
-ITEM("concrete"):set_fields {stack_size = 1000}
-ITEM("hazard-concrete"):set_fields {stack_size = 1000}
-ITEM("refined-concrete"):set_fields {stack_size = 1000}
-ITEM("refined-hazard-concrete"):set_fields {stack_size = 1000}
+ITEM("stone-brick"):set_fields{stack_size = 1000}
+ITEM("concrete"):set_fields{stack_size = 1000}
+ITEM("hazard-concrete"):set_fields{stack_size = 1000}
+ITEM("refined-concrete"):set_fields{stack_size = 1000}
+ITEM("refined-hazard-concrete"):set_fields{stack_size = 1000}

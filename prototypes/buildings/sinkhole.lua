@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-sinkhole",
     energy_required = 0.5,
@@ -8,14 +8,14 @@ RECIPE {
         {type = "item", name = "iron-plate",    amount = 40},
         {type = "item", name = "pipe",          amount = 20},
         {type = "item", name = "steel-plate",   amount = 15},
-        {type = "item", name = "stone-brick",   amount = 50}
+        {type = "item", name = "stone-brick",   amount = 50},
     },
     results = {
-        {type = "item", name = "py-sinkhole", amount = 1}
-    }
+        {type = "item", name = "py-sinkhole", amount = 1},
+    },
 }:add_unlock("steel-processing")
 
-ITEM {
+ITEM{
     type = "item",
     name = "py-sinkhole",
     icon = "__pyindustrygraphics__/graphics/icons/py-sinkhole.png",
@@ -24,10 +24,10 @@ ITEM {
     subgroup = "py-void",
     order = "a",
     place_result = "py-sinkhole",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "furnace",
     name = "py-sinkhole",
     icon = "__pyindustrygraphics__/graphics/icons/py-sinkhole.png",
@@ -52,16 +52,16 @@ ENTITY {
     resistances = {
         {
             type = "fire",
-            percent = 90
+            percent = 90,
         },
         {
             type = "explosion",
-            percent = 30
+            percent = 30,
         },
         {
             type = "impact",
-            percent = 30
-        }
+            percent = 30,
+        },
     },
     collision_box = {{-1.2, -1.2}, {1.2, 1.2}},
     selection_box = {{-1.5, -1.5}, {1.5, 1.5}},
@@ -69,10 +69,10 @@ ENTITY {
     energy_usage = "1kW",
     crafting_speed = 2,
     energy_source = {
-        type = "void"
+        type = "void",
     },
     graphics_set = {
-        animation = _G.make_4way_animation_from_spritesheet {
+        animation = _G.make_4way_animation_from_spritesheet{
             layers = {
                 {
                     filename = "__pyindustrygraphics__/graphics/entity/py-sinkhole/py-sinkhole.png",
@@ -81,7 +81,7 @@ ENTITY {
                     height = 192,
                     frame_count = 1,
                     shift = {0.0, -0.0},
-                    scale = 0.5
+                    scale = 0.5,
                 },
                 {
                     filename = "__pyindustrygraphics__/graphics/entity/py-sinkhole/shadow.png",
@@ -91,13 +91,13 @@ ENTITY {
                     frame_count = 1,
                     draw_as_shadow = true,
                     shift = {0.3, -0.0},
-                    scale = 0.5
-                }
-            }
+                    scale = 0.5,
+                },
+            },
         },
     },
     graphics_set_flipped = {
-        animation = py.flip_4way_animation(_G.make_4way_animation_from_spritesheet {
+        animation = py.flip_4way_animation(_G.make_4way_animation_from_spritesheet{
             layers = {
                 {
                     filename = "__pyindustrygraphics__/graphics/entity/py-sinkhole/py-sinkhole.png",
@@ -106,7 +106,7 @@ ENTITY {
                     height = 192,
                     frame_count = 1,
                     shift = {0.0, -0.0},
-                    scale = 0.5
+                    scale = 0.5,
                 },
                 {
                     filename = "__pyindustrygraphics__/graphics/entity/py-sinkhole/shadow.png",
@@ -116,10 +116,10 @@ ENTITY {
                     frame_count = 1,
                     draw_as_shadow = true,
                     shift = {0.3, -0.0},
-                    scale = 0.5
-                }
-            }
-        })
+                    scale = 0.5,
+                },
+            },
+        }),
     },
     fluid_boxes = {
         {
@@ -127,7 +127,7 @@ ENTITY {
             pipe_picture = py.pipe_pictures("assembling-machine-3", nil, nil, nil, nil),
             pipe_covers = py.pipe_covers(true, true, true, true),
             volume = 100000,
-            pipe_connections = {{flow_direction = "input", position = {1.0, 0.0}, direction = defines.direction.east}}
+            pipe_connections = {{flow_direction = "input", position = {1.0, 0.0}, direction = defines.direction.east}},
         },
     },
     fast_replaceable_group = "py-sinkhole",

@@ -1,4 +1,4 @@
-TECHNOLOGY {
+TECHNOLOGY{
     type = "technology",
     name = "radars-mk01",
     icon = "__pyindustrygraphics__/graphics/technology/radars-mk01.png",
@@ -12,29 +12,29 @@ TECHNOLOGY {
             {"automation-science-pack", 2},
             {"logistic-science-pack",   2},
         },
-        time = 45
-    }
+        time = 45,
+    },
 }
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-local-radar",
     ingredients = {
         {type = "item", name = "iron-gear-wheel", amount = 5},
         {type = "item", name = "iron-plate",      amount = 10},
         {type = "item", name = "wood",            amount = 20},
-        {type = "item", name = "engine-unit",     amount = 1}
+        {type = "item", name = "engine-unit",     amount = 1},
     },
     results = {
-        {type = "item", name = "py-local-radar", amount = 1}
+        {type = "item", name = "py-local-radar", amount = 1},
     },
-    enabled = false
+    enabled = false,
 }:add_unlock("radars-mk01")
 
 RECIPE("radar"):remove_unlock("radar"):add_unlock("radars-mk01").enabled = false
 TECHNOLOGY("radar").hidden = true
 
-ITEM {
+ITEM{
     type = "item",
     name = "py-local-radar",
     icon = "__pyindustrygraphics__/graphics/icons/radar.png",
@@ -43,10 +43,10 @@ ITEM {
     subgroup = "defensive-structure",
     order = "d[radar]-a[radar]",
     place_result = "py-local-radar",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "radar",
     name = "py-local-radar",
     icon = "__pyindustrygraphics__/graphics/icons/radar.png",
@@ -58,12 +58,12 @@ ENTITY {
     resistances = {
         {
             type = "fire",
-            percent = 70
+            percent = 70,
         },
         {
             type = "impact",
-            percent = 30
-        }
+            percent = 30,
+        },
     },
     collision_box = {{-1.2, -1.2}, {1.2, 1.2}},
     selection_box = {{-1.5, -1.5}, {1.5, 1.5}},
@@ -75,7 +75,7 @@ ENTITY {
     energy_per_nearby_scan = "50kJ",
     energy_source = {
         type = "electric",
-        usage_priority = "secondary-input"
+        usage_priority = "secondary-input",
     },
     energy_usage = "25kW",
     integration_patch = {
@@ -85,7 +85,7 @@ ENTITY {
         height = 216,
         line_length = 1,
         shift = util.by_pixel(1.5, 4),
-        scale = 0.5
+        scale = 0.5,
     },
     pictures = {
         layers = {
@@ -98,7 +98,7 @@ ENTITY {
                 direction_count = 50,
                 line_length = 10,
                 shift = util.by_pixel(1, -16),
-                scale = 0.5
+                scale = 0.5,
             },
             {
                 filename = "__pyindustrygraphics__/graphics/entity/radar/radar-shadow.png",
@@ -110,12 +110,12 @@ ENTITY {
                 line_length = 8,
                 shift = util.by_pixel(39.25, 3),
                 draw_as_shadow = true,
-                scale = 0.5
-            }
-        }
+                scale = 0.5,
+            },
+        },
     },
     impact_category = "metal-large",
     working_sound = table.deepcopy(data.raw.radar.radar.working_sound),
     radius_minimap_visualisation_color = {r = 0.059, g = 0.092, b = 0.235, a = 0.275},
-    rotation_speed = 0.005
+    rotation_speed = 0.005,
 }

@@ -19,7 +19,7 @@ updates.locomotive =
                         priority = "very-low",
                         direction_count = 160,
                         scale = 0.5,
-                        usage = "train"
+                        usage = "train",
                     }
                 ),
                 util.sprite_load("__pyindustrygraphics__/graphics/entity/mk02-train/locomotive/sloped/loco-mask-sloped",
@@ -33,12 +33,12 @@ updates.locomotive =
                         draw_as_glow = true,
                         blend_mode = "normal",
                         scale = 0.5,
-                        usage = "train"
+                        usage = "train",
                     }
-                )
-            }
-        }
-    }
+                ),
+            },
+        },
+    },
 }
 
 updates.fluid_wagon =
@@ -56,7 +56,7 @@ updates.fluid_wagon =
                         priority = "very-low",
                         direction_count = 160,
                         scale = 0.5,
-                        usage = "train"
+                        usage = "train",
                     }
                 ),
                 util.sprite_load("__pyindustrygraphics__/graphics/entity/mk02-train/fluid-wagon/sloped/fluid-mask-sloped",
@@ -69,12 +69,12 @@ updates.fluid_wagon =
                         draw_as_glow = true,
                         blend_mode = "additive",
                         scale = 0.5,
-                        usage = "train"
+                        usage = "train",
                     }
-                )
-            }
-        }
-    }
+                ),
+            },
+        },
+    },
 }
 
 updates.cargo_wagon =
@@ -92,7 +92,7 @@ updates.cargo_wagon =
                         priority = "very-low",
                         direction_count = 160,
                         scale = 0.5,
-                        usage = "train"
+                        usage = "train",
                     }
                 ),
                 util.sprite_load("__pyindustrygraphics__/graphics/entity/mk02-train/cargo-wagon/sloped/wagon-mask-sloped",
@@ -105,12 +105,12 @@ updates.cargo_wagon =
                         draw_as_glow = true,
                         blend_mode = "additive",
                         scale = 0.5,
-                        usage = "train"
+                        usage = "train",
                     }
-                )
-            }
-        }
-    }
+                ),
+            },
+        },
+    },
 }
 
 
