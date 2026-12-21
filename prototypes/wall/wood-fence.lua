@@ -1,21 +1,21 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "wood-fence",
     categories = {"crafting"},
     enabled = false,
     ingredients = {
-        {type = "item", name = "wood", amount = 2}
+        {type = "item", name = "wood", amount = 2},
     },
     results = {
-        {type = "item", name = "wood-fence", amount = 1}
-    }
+        {type = "item", name = "wood-fence", amount = 1},
+    },
 }:add_unlock("py-asphalt")
 
 if mods.pycoalprocessing then
     RECIPE("wood-fence"):replace_ingredient_unsafe("wood", "treated-wood")
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "wood-fence",
     icon = "__pyindustrygraphics__/graphics/icons/wood-fence.png",
@@ -24,10 +24,10 @@ ITEM {
     subgroup = "py-walls",
     order = "z",
     place_result = "wood-fence",
-    stack_size = 100
+    stack_size = 100,
 }
 
-ENTITY {
+ENTITY{
     type = "wall",
     name = "wood-fence",
     icon = "__pyindustrygraphics__/graphics/icons/wood-fence.png",
@@ -48,33 +48,33 @@ ENTITY {
         filename = "__base__/graphics/entity/wall/wall-diode-green.png",
         width = 21,
         height = 22,
-        shift = {0, -0.78125}
+        shift = {0, -0.78125},
     },
     wall_diode_green_light = {
         minimum_darkness = 0.3,
         color = {g = 1},
         shift = {0, -0.78125},
         size = 1,
-        intensity = 0.3
+        intensity = 0.3,
     },
     wall_diode_red = {
         filename = "__base__/graphics/entity/wall/wall-diode-red.png",
         width = 21,
         height = 22,
-        shift = {0, -0.78125}
+        shift = {0, -0.78125},
     },
     wall_diode_red_light = {
         minimum_darkness = 0.3,
         color = {r = 1},
         shift = {0, -0.78125},
         size = 1,
-        intensity = 0.3
+        intensity = 0.3,
     },
     resistances = {
         {type = "physical",  decrease = 5, percent = 40},
         {type = "explosion", decrease = 2, percent = 40},
         {type = "fire",      percent = 20},
-        {type = "acid",      percent = 20}
+        {type = "acid",      percent = 20},
     },
     pictures = {
         single = {
@@ -83,8 +83,8 @@ ENTITY {
                 priority = "extra-high",
                 width = 32,
                 height = 49,
-                shift = {0, -0.0}
-            }
+                shift = {0, -0.0},
+            },
         },
         straight_vertical = {
             {
@@ -92,8 +92,8 @@ ENTITY {
                 priority = "extra-high",
                 width = 32,
                 height = 55,
-                shift = {0, -0.0}
-            }
+                shift = {0, -0.0},
+            },
         },
         straight_horizontal = {
             {
@@ -101,8 +101,8 @@ ENTITY {
                 priority = "extra-high",
                 width = 32,
                 height = 48,
-                shift = {0, -0.0}
-            }
+                shift = {0, -0.0},
+            },
         },
         corner_right_down = {
             {
@@ -110,8 +110,8 @@ ENTITY {
                 priority = "extra-high",
                 width = 32,
                 height = 48,
-                shift = {0, -0.0}
-            }
+                shift = {0, -0.0},
+            },
         },
         corner_left_down = {
             {
@@ -119,8 +119,8 @@ ENTITY {
                 priority = "extra-high",
                 width = 32,
                 height = 48,
-                shift = {0.0, -0.0}
-            }
+                shift = {0.0, -0.0},
+            },
         },
         t_up = {
             {
@@ -128,8 +128,8 @@ ENTITY {
                 priority = "extra-high",
                 width = 32,
                 height = 48,
-                shift = {0, -0.0}
-            }
+                shift = {0, -0.0},
+            },
         },
         ending_right = {
             {
@@ -137,8 +137,8 @@ ENTITY {
                 priority = "extra-high",
                 width = 32,
                 height = 48,
-                shift = {0, -0.0}
-            }
+                shift = {0, -0.0},
+            },
         },
         ending_left = {
             {
@@ -146,8 +146,8 @@ ENTITY {
                 priority = "extra-high",
                 width = 32,
                 height = 48,
-                shift = {0, -0.0}
-            }
-        }
-    }
+                shift = {0, -0.0},
+            },
+        },
+    },
 }

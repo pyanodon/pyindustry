@@ -1,13 +1,13 @@
 for f, _ in pairs(data.raw.fluid) do
-    for i, recipe_name in pairs {
+    for i, recipe_name in pairs{
         "empty-" .. f .. "-canister",
         "empty-" .. f .. "-barrel",
         "fill-" .. f .. "-canister",
-        f .. "-barrel"
+        f .. "-barrel",
     } do
         local recipe = data.raw.recipe[recipe_name] and RECIPE(recipe_name)
         if recipe ~= nil then
-            recipe:set_fields {hide_from_player_crafting = true, hide_from_stats = true}
+            recipe:set_fields{hide_from_player_crafting = true, hide_from_stats = true}
             -- This is backwards, I blame king
             if recipe_name:match("^empty") then
                 recipe.categories = {"py-barreling"}
@@ -85,7 +85,7 @@ if settings.startup["py-braided-pipes"].value then
         ::continue::
     end
 
-    for _, pipe in pairs {table.unpack(data.raw["pipe"]), table.unpack(data.raw["pipe-to-ground"])} do
+    for _, pipe in pairs{table.unpack(data.raw["pipe"]), table.unpack(data.raw["pipe-to-ground"])} do
         ---@diagnostic disable-next-line: undefined-field
         for _, pipe_connection in pairs(pipe.fluid_box.pipe_connections) do
             if pipe_connection.connection_category == nil then

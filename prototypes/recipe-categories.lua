@@ -1,22 +1,22 @@
-data:extend {
+data:extend{
     {
         type = "recipe-category",
-        name = "py-incineration"
+        name = "py-incineration",
     },
     {
         type = "recipe-category",
-        name = "py-venting"
+        name = "py-venting",
     },
     {
         type = "recipe-category",
-        name = "py-runoff"
+        name = "py-runoff",
     },
     {
         type = "recipe-category",
-        name = "py-barreling"
+        name = "py-barreling",
     },
     {
         type = "recipe-category",
-        name = "py-unbarreling"
+        name = "py-unbarreling",
     },
 }

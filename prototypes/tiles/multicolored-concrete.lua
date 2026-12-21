@@ -1,7 +1,7 @@
 local refined_properties = {
     walking_speed_modifier = 3.5,
     vehicle_friction_modifier = 0.6,
-    decorative_removal_probability = 1.0
+    decorative_removal_probability = 1.0,
 }
 
 local colors = {
@@ -15,7 +15,7 @@ local colors = {
     {name = "black",  player_color = {r = 0.1, g = 0.1, b = 0.1, a = 0.5},       chat_color = {r = 0.5, g = 0.5, b = 0.5},       dye = {type = "item", name = "carbon-black", amount = 1}},
     {name = "brown",  player_color = {r = 0.300, g = 0.117, b = 0.0, a = 0.5},   chat_color = {r = 0.757, g = 0.522, b = 0.371}, dye = {type = "item", name = "used-comb", amount = 1}},
     {name = "cyan",   player_color = {r = 0.275, g = 0.755, b = 0.712, a = 0.5}, chat_color = {r = 0.335, g = 0.918, b = 0.866}, dye = {type = "fluid", name = "cyanic-acid", amount = 10}},
-    {name = "acid",   player_color = {r = 0.559, g = 0.761, b = 0.157, a = 0.5}, chat_color = {r = 0.708, g = 0.996, b = 0.134}, dye = {type = "fluid", name = "acetic-acid", amount = 10}}
+    {name = "acid",   player_color = {r = 0.559, g = 0.761, b = 0.157, a = 0.5}, chat_color = {r = 0.708, g = 0.996, b = 0.134}, dye = {type = "fluid", name = "acetic-acid", amount = 10}},
 }
 
 for i, color_data in pairs(colors) do
@@ -26,39 +26,39 @@ for i, color_data in pairs(colors) do
     tile.mined_sound = {filename = "__base__/sound/deconstruct-bricks.ogg"}
     tile.collision_mask = {layers = {ground_tile = true}}
 
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = name,
         categories = {"mixer"},
         enabled = false,
         ingredients = {
             {type = "item", name = "refined-concrete", amount = 2},
-            color_data.dye
+            color_data.dye,
         },
         results = {
-            {type = "item", name = name, amount = 3}
+            {type = "item", name = name, amount = 3},
         },
         requester_paste_multiplier = 4,
-        energy_required = 1
+        energy_required = 1,
     }:add_unlock("py-asphalt-mk03")
 
-    ITEM {
+    ITEM{
         type = "item",
         name = name,
         icons = {
             {
                 icon = data.raw.item["refined-concrete"].icon,
                 tint = color_data.chat_color,
-                icon_size = 64
-            }
+                icon_size = 64,
+            },
         },
         flags = {},
         subgroup = "py-tiles-2",
         order = "" .. i,
         stack_size = 1000,
         place_as_tile = {result = name, condition_size = 1, condition = {layers = {water_tile = true}}},
-        localised_name = tile.localised_name
-    }--[[@as data.ItemPrototype]]
+        localised_name = tile.localised_name,
+    } --[[@as data.ItemPrototype]]
 end
 
 TILE("refined-concrete"):set_fields(refined_properties)

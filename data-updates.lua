@@ -40,7 +40,8 @@ end
             end
         end
     end
-end]] --
+end]]
+--
 
 if mods["valves"] then
     data.raw.valve["valves-top_up"].next_upgrade = "py-underflow-valve"

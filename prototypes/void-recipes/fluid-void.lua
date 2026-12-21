@@ -1,7 +1,7 @@
 local ignored = settings.startup["py-show-voiding-in-stats"].value and 0 or 20000
 
 local function make_fluid_recipe(name, locale, icons, categories, fluid, subgroup)
-    RECIPE {
+    RECIPE{
         name = name,
         type = "recipe",
         localised_name = locale,
@@ -15,7 +15,7 @@ local function make_fluid_recipe(name, locale, icons, categories, fluid, subgrou
         icons = icons,
         icon_size = 32,
         subgroup = subgroup or "py-void",
-        autotech_ignore = true
+        autotech_ignore = true,
     }
 end
 

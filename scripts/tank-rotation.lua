@@ -1,6 +1,6 @@
 -- https://github.com/pyanodon/pybugreports/issues/920
 
-local tanks_to_reset_rotation = table.invert {
+local tanks_to_reset_rotation = table.invert{
     "py-tank-2",
     "py-tank-4",
     "py-tank-5",

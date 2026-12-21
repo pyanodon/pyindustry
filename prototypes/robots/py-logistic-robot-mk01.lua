@@ -1,7 +1,7 @@
 local sounds = require "__base__/prototypes/entity/sounds"
 
 local cargo_bot =
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "py-logistic-robot-mk01",
         energy_required = 10,
@@ -16,15 +16,15 @@ local cargo_bot =
             {type = "item", name = "steam-engine",       amount = 1},
         },
         results = {
-            {type = "item", name = "py-logistic-robot-mk01", amount = 1}
-        }
-    }:add_ingredient {type = "fluid", name = "fish-oil", amount = 50}
-cargo_bot:add_unlock {"logistic-robotics"}
+            {type = "item", name = "py-logistic-robot-mk01", amount = 1},
+        },
+    }:add_ingredient{type = "fluid", name = "fish-oil", amount = 50}
+cargo_bot:add_unlock{"logistic-robotics"}
 if mods.pycoalprocessing then
     cargo_bot:replace_ingredient_unsafe("copper-plate", {type = "item", name = "nichrome", amount = 2}):replace_ingredient_unsafe("iron-plate", "niobium-plate")
 end
 
-local bot_item = ITEM {
+local bot_item = ITEM{
     type = "item",
     name = "py-logistic-robot-mk01",
     icon = "__pyindustrygraphics__/graphics/icons/py-logistic-robot-01.png",
@@ -33,14 +33,14 @@ local bot_item = ITEM {
     subgroup = "py-robots",
     order = "c",
     place_result = "py-logistic-robot-mk01",
-    stack_size = 50
+    stack_size = 50,
 }
 
 if data.raw["item-subgroup"]["py-hightech-items"] then
     bot_item:subgroup_order("py-hightech-items", "b")
 end
 
-ENTITY {
+ENTITY{
     type = "logistic-robot",
     tall = true,
     name = "py-logistic-robot-mk01",
@@ -70,7 +70,7 @@ ENTITY {
         shift = util.by_pixel(0, 0),
         direction_count = 16,
         --y = 84,
-        scale = 0.5
+        scale = 0.5,
     },
     idle_with_cargo = {
         filename = "__pyindustrygraphics__/graphics/entity/py-logistic-robot-01/idle-cargo.png",
@@ -81,7 +81,7 @@ ENTITY {
         frame_count = 1,
         shift = util.by_pixel(0, 0),
         direction_count = 16,
-        scale = 0.5
+        scale = 0.5,
     },
     in_motion = {
         filename = "__pyindustrygraphics__/graphics/entity/py-logistic-robot-01/run.png",
@@ -92,7 +92,7 @@ ENTITY {
         frame_count = 1,
         shift = util.by_pixel(0, 0),
         direction_count = 16,
-        scale = 0.5
+        scale = 0.5,
     },
     in_motion_with_cargo = {
         filename = "__pyindustrygraphics__/graphics/entity/py-logistic-robot-01/run-cargo.png",
@@ -103,7 +103,7 @@ ENTITY {
         frame_count = 1,
         shift = util.by_pixel(0, 0),
         direction_count = 16,
-        scale = 0.5
+        scale = 0.5,
     },
     shadow_idle = {
         filename = "__pyindustrygraphics__/graphics/entity/py-logistic-robot-01/shadow.png",
@@ -115,7 +115,7 @@ ENTITY {
         shift = util.by_pixel(33.5, 18.75),
         draw_as_shadow = true,
         direction_count = 16,
-        scale = 0.5
+        scale = 0.5,
     },
     shadow_idle_with_cargo = {
         filename = "__pyindustrygraphics__/graphics/entity/py-logistic-robot-01/shadow-cargo.png",
@@ -127,7 +127,7 @@ ENTITY {
         shift = util.by_pixel(33.5, 18.75),
         draw_as_shadow = true,
         direction_count = 16,
-        scale = 0.5
+        scale = 0.5,
     },
     shadow_in_motion = {
         filename = "__pyindustrygraphics__/graphics/entity/py-logistic-robot-01/shadow.png",
@@ -139,7 +139,7 @@ ENTITY {
         shift = util.by_pixel(33.5, 18.75),
         draw_as_shadow = true,
         direction_count = 16,
-        scale = 0.5
+        scale = 0.5,
     },
     shadow_in_motion_with_cargo = {
         filename = "__pyindustrygraphics__/graphics/entity/py-logistic-robot-01/shadow-cargo.png",
@@ -151,7 +151,7 @@ ENTITY {
         shift = util.by_pixel(33.5, 18.75),
         draw_as_shadow = true,
         direction_count = 16,
-        scale = 0.5
+        scale = 0.5,
     },
     working_sound = sounds.flying_robot(0.5),
 }

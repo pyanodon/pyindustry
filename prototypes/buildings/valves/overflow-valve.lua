@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-overflow-valve",
     energy_required = 2,
@@ -7,14 +7,14 @@ RECIPE {
         {type = "item", name = "electronic-circuit", amount = 1},
         {type = "item", name = "steel-plate",        amount = 1},
         {type = "item", name = "iron-gear-wheel",    amount = 1},
-        {type = "item", name = "pipe",               amount = 1}
+        {type = "item", name = "pipe",               amount = 1},
     },
     results = {
-        {type = "item", name = "py-overflow-valve", amount = 1}
-    }
+        {type = "item", name = "py-overflow-valve", amount = 1},
+    },
 }:add_unlock("fluid-handling")
 
-ITEM {
+ITEM{
     type = "item",
     name = "py-overflow-valve",
     icon = "__pyindustrygraphics__/graphics/icons/overflow-valve.png",
@@ -23,10 +23,10 @@ ITEM {
     subgroup = "py-pipes",
     order = "pipe[niobium]-flow-b",
     place_result = "py-overflow-valve",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     name = "py-overflow-valve",
     type = "valve",
     mode = "overflow",
@@ -50,14 +50,14 @@ ENTITY {
             {
                 position = {0, 0},
                 direction = defines.direction.south,
-                flow_direction = "output"
+                flow_direction = "output",
             },
             {
                 position = {0, -0},
                 direction = defines.direction.north,
-                flow_direction = "input-output"
-            }
-        }
+                flow_direction = "input-output",
+            },
+        },
     },
     animations = {
         north = {
@@ -69,7 +69,7 @@ ENTITY {
                     height = 128,
                     shift = {0.0, -0.5},
                     scale = 0.5,
-                    x = 64 * 0
+                    x = 64 * 0,
                 },
                 {
                     filename = "__pyindustrygraphics__/graphics/entity/py-valves/overflow-valve-arrows.png",
@@ -78,7 +78,7 @@ ENTITY {
                     height = 128,
                     shift = {0.0, -0.5},
                     scale = 0.5,
-                    x = 64 * 0
+                    x = 64 * 0,
                 },
                 {
                     filename = "__pyindustrygraphics__/graphics/entity/py-valves/overflow-valve-shadow.png",
@@ -88,9 +88,9 @@ ENTITY {
                     height = 48,
                     shift = util.by_pixel(12, 0),
                     scale = 0.5,
-                    x = 96 * 0
-                }
-            }
+                    x = 96 * 0,
+                },
+            },
         },
         east = {
             layers = {
@@ -101,7 +101,7 @@ ENTITY {
                     height = 128,
                     shift = {0.0, -0.5},
                     scale = 0.5,
-                    x = 64 * 1
+                    x = 64 * 1,
                 },
                 {
                     filename = "__pyindustrygraphics__/graphics/entity/py-valves/overflow-valve-arrows.png",
@@ -110,7 +110,7 @@ ENTITY {
                     height = 128,
                     shift = {0.0, -0.5},
                     scale = 0.5,
-                    x = 64 * 1
+                    x = 64 * 1,
                 },
                 {
                     filename = "__pyindustrygraphics__/graphics/entity/py-valves/overflow-valve-shadow.png",
@@ -120,9 +120,9 @@ ENTITY {
                     height = 48,
                     shift = util.by_pixel(12, 0),
                     scale = 0.5,
-                    x = 96 * 1
-                }
-            }
+                    x = 96 * 1,
+                },
+            },
         },
         south = {
             layers = {
@@ -133,7 +133,7 @@ ENTITY {
                     height = 128,
                     shift = {0.0, -0.5},
                     scale = 0.5,
-                    x = 64 * 2
+                    x = 64 * 2,
                 },
                 {
                     filename = "__pyindustrygraphics__/graphics/entity/py-valves/overflow-valve-arrows.png",
@@ -142,7 +142,7 @@ ENTITY {
                     height = 128,
                     shift = {0.0, -0.5},
                     scale = 0.5,
-                    x = 64 * 2
+                    x = 64 * 2,
                 },
                 {
                     filename = "__pyindustrygraphics__/graphics/entity/py-valves/overflow-valve-shadow.png",
@@ -152,9 +152,9 @@ ENTITY {
                     height = 48,
                     shift = util.by_pixel(12, 0),
                     scale = 0.5,
-                    x = 96 * 0
-                }
-            }
+                    x = 96 * 0,
+                },
+            },
         },
         west = {
             layers = {
@@ -165,7 +165,7 @@ ENTITY {
                     height = 128,
                     shift = {0.0, -0.5},
                     scale = 0.5,
-                    x = 64 * 3
+                    x = 64 * 3,
                 },
                 {
                     filename = "__pyindustrygraphics__/graphics/entity/py-valves/overflow-valve-arrows.png",
@@ -174,7 +174,7 @@ ENTITY {
                     height = 128,
                     shift = {0.0, -0.5},
                     scale = 0.5,
-                    x = 64 * 3
+                    x = 64 * 3,
                 },
                 {
                     filename = "__pyindustrygraphics__/graphics/entity/py-valves/overflow-valve-shadow.png",
@@ -184,9 +184,9 @@ ENTITY {
                     height = 48,
                     shift = util.by_pixel(12, 0),
                     scale = 0.5,
-                    x = 96 * 1
-                }
-            }
-        }
+                    x = 96 * 1,
+                },
+            },
+        },
     },
 }

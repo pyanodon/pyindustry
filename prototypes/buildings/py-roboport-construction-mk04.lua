@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-ze-mk04",
     energy_required = 0.5,
@@ -8,15 +8,15 @@ RECIPE {
         {type = "item", name = "low-density-structure", amount = 10},
     },
     results = {
-        {type = "item", name = "py-ze-mk04", amount = 1}
-    }
+        {type = "item", name = "py-ze-mk04", amount = 1},
+    },
 }
 
 if mods.pycoalprocessing then
-    RECIPE("py-ze-mk04"):add_ingredient_unsafe {type = "item", name = "nbfe-alloy", amount = 10}:add_ingredient_unsafe {type = "item", name = "kevlar", amount = 30}
+    RECIPE("py-ze-mk04"):add_ingredient_unsafe{type = "item", name = "nbfe-alloy", amount = 10}:add_ingredient_unsafe{type = "item", name = "kevlar", amount = 30}
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "py-ze-mk04",
     icon = "__pyindustrygraphics__/graphics/icons/py-ze-mk04.png",
@@ -25,10 +25,10 @@ ITEM {
     subgroup = "py-stations",
     order = "a",
     place_result = "py-ze-mk04",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "roboport",
     name = "py-ze-mk04",
     icon = "__pyindustrygraphics__/graphics/icons/py-ze-mk04.png",
@@ -42,19 +42,19 @@ ENTITY {
     resistances = {
         {
             type = "fire",
-            percent = 60
+            percent = 60,
         },
         {
             type = "impact",
-            percent = 30
-        }
+            percent = 30,
+        },
     },
     dying_explosion = "medium-explosion",
     energy_source = {
         type = "electric",
         usage_priority = "secondary-input",
         input_flow_limit = "5MW",
-        buffer_capacity = "300MJ"
+        buffer_capacity = "300MJ",
     },
     recharge_minimum = "60MJ",
     energy_usage = "600kW",
@@ -77,7 +77,7 @@ ENTITY {
                 height = 4,
                 shift = util.by_pixel(0, -0),
             },
-        }
+        },
     },
     base_patch = {
         layers = {
@@ -87,7 +87,7 @@ ENTITY {
                 height = 4,
                 shift = util.by_pixel(0, -0),
             },
-        }
+        },
     },
     base_animation = {
         layers = {
@@ -100,7 +100,7 @@ ENTITY {
                 frame_count = 30,
                 animation_speed = 0.2,
                 shift = util.by_pixel(0, -48),
-                allow_reducing_frames = true
+                allow_reducing_frames = true,
             },
             {
                 filename = "__pyindustrygraphics__/graphics/entity/py-zone-extender-mk04/ao.png",
@@ -111,7 +111,7 @@ ENTITY {
                 frame_count = 30,
                 animation_speed = 0.2,
                 shift = util.by_pixel(0, -32),
-                allow_reducing_frames = true
+                allow_reducing_frames = true,
             },
             {
                 filename = "__pyindustrygraphics__/graphics/entity/py-zone-extender-mk04/l.png",
@@ -123,7 +123,7 @@ ENTITY {
                 draw_as_glow = true,
                 animation_speed = 0.2,
                 shift = util.by_pixel(0, -48),
-                allow_reducing_frames = true
+                allow_reducing_frames = true,
             },
             {
                 filename = "__pyindustrygraphics__/graphics/entity/py-zone-extender-mk04/sh.png",
@@ -135,9 +135,9 @@ ENTITY {
                 draw_as_shadow = true,
                 animation_speed = 0.2,
                 shift = util.by_pixel(16, 16),
-                allow_reducing_frames = true
+                allow_reducing_frames = true,
             },
-        }
+        },
 
     },
     door_animation_up = {
@@ -148,7 +148,7 @@ ENTITY {
                 height = 4,
                 shift = util.by_pixel(0, -0),
             },
-        }
+        },
     },
     door_animation_down = {
         layers = {
@@ -158,7 +158,7 @@ ENTITY {
                 height = 4,
                 shift = util.by_pixel(0, -0),
             },
-        }
+        },
     },
     recharging_animation = {
         filename = "__pyindustrygraphics__/graphics/entity/py-roboport-mk01/effect.png",
@@ -168,13 +168,13 @@ ENTITY {
         frame_count = 16,
         shift = util.by_pixel(-1, -21),
         scale = 0.5,
-        animation_speed = 0.5
+        animation_speed = 0.5,
     },
     impact_category = "metal-large",
     working_sound = {
-        sound = {filename = "__base__/sound/roboport-working.ogg", volume = 0.6, audible_distance_modifier = 0.5,},
+        sound = {filename = "__base__/sound/roboport-working.ogg", volume = 0.6, audible_distance_modifier = 0.5},
         max_sounds_per_prototype = 3,
-        probability = 1 / (5 * 60) -- average pause between the sound is 5 seconds
+        probability = 1 / (5 * 60), -- average pause between the sound is 5 seconds
     },
     recharging_light = {intensity = 0.4, size = 5, color = {r = 1.0, g = 1.0, b = 1.0}},
     request_to_open_door_timeout = 15,
@@ -184,19 +184,19 @@ ENTITY {
     open_door_trigger_effect = {
         {
             type = "play-sound",
-            sound = {filename = "__base__/sound/roboport-door.ogg", volume = 0.4}
-        }
+            sound = {filename = "__base__/sound/roboport-door.ogg", volume = 0.4},
+        },
     },
     close_door_trigger_effect = {
         {
             type = "play-sound",
-            sound = {filename = "__base__/sound/roboport-door.ogg", volume = 0.4}
-        }
+            sound = {filename = "__base__/sound/roboport-door.ogg", volume = 0.4},
+        },
     },
     circuit_connector = circuit_connector_definitions["py-roboport-ze-mk4"],
     circuit_wire_max_distance = _G.default_circuit_wire_max_distance,
     default_available_logistic_output_signal = {type = "virtual", name = "signal-X"},
     default_total_logistic_output_signal = {type = "virtual", name = "signal-Y"},
     default_available_construction_output_signal = {type = "virtual", name = "signal-Z"},
-    default_total_construction_output_signal = {type = "virtual", name = "signal-T"}
+    default_total_construction_output_signal = {type = "virtual", name = "signal-T"},
 }

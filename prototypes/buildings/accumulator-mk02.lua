@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "accumulator-mk02",
     energy_required = 0.5,
@@ -12,24 +12,24 @@ RECIPE {
         {type = "item", name = "steel-plate",     amount = 60},
     },
     results = {
-        {type = "item", name = "accumulator-mk02", amount = 1}
-    }
+        {type = "item", name = "accumulator-mk02", amount = 1},
+    },
 }:add_unlock("py-accumulator-mk02")
 
 if mods.pycoalprocessing then
-    RECIPE("accumulator-mk02"):replace_ingredient_unsafe("steel-plate", "nexelit-plate"):add_ingredient_unsafe {type = "item", name = "optical-fiber", amount = 30}
+    RECIPE("accumulator-mk02"):replace_ingredient_unsafe("steel-plate", "nexelit-plate"):add_ingredient_unsafe{type = "item", name = "optical-fiber", amount = 30}
 end
 
 if mods.pyrawores then
-    RECIPE("accumulator-mk02"):add_ingredient_unsafe {type = "fluid", name = "liquid-nitrogen", amount = 50}
+    RECIPE("accumulator-mk02"):add_ingredient_unsafe{type = "fluid", name = "liquid-nitrogen", amount = 50}
 end
 
 if mods.pyhightech then
-    RECIPE("accumulator-mk02"):add_ingredient_unsafe {type = "item", name = "used-nexelit-battery", amount = 5}
-    RECIPE("accumulator-mk02"):remove_ingredient("battery"):add_ingredient_unsafe {type = "item", name = "re-magnet", amount = 10}:add_ingredient_unsafe {type = "item", name = "sc-coil", amount = 10}
+    RECIPE("accumulator-mk02"):add_ingredient_unsafe{type = "item", name = "used-nexelit-battery", amount = 5}
+    RECIPE("accumulator-mk02"):remove_ingredient("battery"):add_ingredient_unsafe{type = "item", name = "re-magnet", amount = 10}:add_ingredient_unsafe{type = "item", name = "sc-coil", amount = 10}
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "accumulator-mk02",
     icon = "__pyindustrygraphics__/graphics/icons/accumulator-mk02.png",
@@ -38,10 +38,10 @@ ITEM {
     subgroup = "py-electric",
     order = "a",
     place_result = "accumulator-mk02",
-    stack_size = 50
+    stack_size = 50,
 }
 
-ENTITY {
+ENTITY{
     type = "accumulator",
     name = "accumulator-mk02",
     icon = "__pyindustrygraphics__/graphics/icons/accumulator-mk02.png",
@@ -57,13 +57,13 @@ ENTITY {
         buffer_capacity = "15GJ",
         usage_priority = "tertiary",
         input_flow_limit = "2GW",
-        output_flow_limit = "2GW"
+        output_flow_limit = "2GW",
     } or {
         type = "electric",
         buffer_capacity = "450MJ",
         usage_priority = "tertiary",
         input_flow_limit = "50000kW",
-        output_flow_limit = "50000kW"
+        output_flow_limit = "50000kW",
     },
     tall = true,
     chargable_graphics = {
@@ -82,7 +82,7 @@ ENTITY {
             frame_count = 70,
             shift = util.by_pixel(16, -64),
             animation_speed = 0.3,
-            allow_reducing_frames = true
+            allow_reducing_frames = true,
         },
         charge_cooldown = 30,
         charge_light = {intensity = 0.7, size = 7, color = {r = 0.219, g = 0.835, b = 0.188}},
@@ -94,7 +94,7 @@ ENTITY {
             frame_count = 36,
             shift = util.by_pixel(16, -64),
             animation_speed = 0.3,
-            allow_reducing_frames = true
+            allow_reducing_frames = true,
         },
         discharge_cooldown = 60,
         discharge_light = {intensity = 0.7, size = 7, color = {r = 0.862, g = 0.117, b = 0.117}},
@@ -103,16 +103,16 @@ ENTITY {
     working_sound = {
         sound = {
             filename = "__pyindustrygraphics__/sounds/accumulator-mk02.ogg",
-            volume = 0.5
+            volume = 0.5,
         },
         idle_sound = {
             filename = "__base__/sound/accumulator-idle.ogg",
-            volume = 0.2
+            volume = 0.2,
         },
-        max_sounds_per_prototype = 5
+        max_sounds_per_prototype = 5,
     },
     circuit_connector = table.deepcopy(data.raw["accumulator"]["accumulator"].circuit_connector),
     circuit_wire_max_distance = 9,
     default_output_signal = {type = "virtual", name = "signal-A"},
-    fast_replaceable_group = "py-accumulator"
+    fast_replaceable_group = "py-accumulator",
 }

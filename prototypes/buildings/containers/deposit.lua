@@ -18,14 +18,14 @@ local function get_ingredients(name)
             {type = "item", name = "py-deposit-basic",       amount = 1},
             {type = "item", name = "passive-provider-chest", amount = 1},
             {type = "item", name = "iron-plate",             amount = 20},
-            {type = "item", name = "advanced-circuit",       amount = 8}
+            {type = "item", name = "advanced-circuit",       amount = 8},
         }
     elseif name == "active-provider" then
         return {
             {type = "item", name = "py-deposit-basic",      amount = 1},
             {type = "item", name = "active-provider-chest", amount = 1},
             {type = "item", name = "iron-plate",            amount = 20},
-            {type = "item", name = "advanced-circuit",      amount = 8}
+            {type = "item", name = "advanced-circuit",      amount = 8},
         }
     elseif name == "storage" then
         return {
@@ -39,21 +39,21 @@ local function get_ingredients(name)
             {type = "item", name = "py-deposit-basic", amount = 1},
             {type = "item", name = "requester-chest",  amount = 1},
             {type = "item", name = "iron-plate",       amount = 20},
-            {type = "item", name = "advanced-circuit", amount = 8}
+            {type = "item", name = "advanced-circuit", amount = 8},
         }
     elseif name == "buffer" then
         return {
             {type = "item", name = "py-deposit-basic", amount = 1},
             {type = "item", name = "buffer-chest",     amount = 1},
             {type = "item", name = "iron-plate",       amount = 20},
-            {type = "item", name = "advanced-circuit", amount = 8}
+            {type = "item", name = "advanced-circuit", amount = 8},
         }
     else
         return {
             {type = "item", name = "steel-plate",  amount = 80},
             {type = "item", name = "iron-plate",   amount = 150},
             {type = "item", name = "stone-brick",  amount = 25},
-            {type = "item", name = "wooden-chest", amount = 20}
+            {type = "item", name = "wooden-chest", amount = 20},
         }
     end
 end
@@ -63,17 +63,17 @@ local function define_deposit(name, logistics_name)
     local full_name = "py-deposit-" .. name
 
     local recipe =
-        RECIPE {
+        RECIPE{
             type = "recipe",
             name = full_name,
             enabled = false,
             ingredients = get_ingredients(logistics_name),
             results = {
-                {type = "item", name = full_name, amount = 1}
-            }
+                {type = "item", name = full_name, amount = 1},
+            },
         }
 
-    ITEM {
+    ITEM{
         type = "item",
         name = full_name,
         icon = "__pyindustrygraphics__/graphics/icons/containers/deposit-" .. name .. ".png",
@@ -82,11 +82,11 @@ local function define_deposit(name, logistics_name)
         subgroup = "py-containers-deposit",
         order = entity_type .. ((name == "buffer" and "-d") or (name == "requester" and "-e") or "-c") .. "[" .. full_name .. "]",
         place_result = full_name,
-        stack_size = 10
+        stack_size = 10,
     }
 
     local entity =
-        ENTITY {
+        ENTITY{
             type                      = entity_type,
             name                      = full_name,
             icon                      = "__pyindustrygraphics__/graphics/icons/containers/deposit-" .. name .. ".png",
@@ -103,8 +103,8 @@ local function define_deposit(name, logistics_name)
             resistances               = {
                 {
                     type = "fire",
-                    percent = 90
-                }
+                    percent = 90,
+                },
             },
             collision_box             = {{-4.2, -4.2}, {4.2, 4.2}},
             selection_box             = {{-4.5, -4.5}, {4.5, 4.5}},
@@ -120,8 +120,8 @@ local function define_deposit(name, logistics_name)
             },
             circuit_wire_max_distance = 9,
             circuit_connector         = {{
-                points = connectors.points {-1.9, -0.35},
-                sprites = connectors.sprites({-1.8, 0})
+                points = connectors.points{-1.9, -0.35},
+                sprites = connectors.sprites{-1.8, 0},
             }},
         }
 

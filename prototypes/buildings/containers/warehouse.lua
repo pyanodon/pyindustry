@@ -18,14 +18,14 @@ local function get_ingredients(name)
             {type = "item", name = "py-warehouse-basic",     amount = 1},
             {type = "item", name = "passive-provider-chest", amount = 1},
             {type = "item", name = "iron-plate",             amount = 15},
-            {type = "item", name = "advanced-circuit",       amount = 6}
+            {type = "item", name = "advanced-circuit",       amount = 6},
         }
     elseif name == "active-provider" then
         return {
             {type = "item", name = "py-warehouse-basic",    amount = 1},
             {type = "item", name = "active-provider-chest", amount = 1},
             {type = "item", name = "iron-plate",            amount = 15},
-            {type = "item", name = "advanced-circuit",      amount = 6}
+            {type = "item", name = "advanced-circuit",      amount = 6},
         }
     elseif name == "storage" then
         return {
@@ -39,21 +39,21 @@ local function get_ingredients(name)
             {type = "item", name = "py-warehouse-basic", amount = 1},
             {type = "item", name = "requester-chest",    amount = 1},
             {type = "item", name = "iron-plate",         amount = 15},
-            {type = "item", name = "advanced-circuit",   amount = 6}
+            {type = "item", name = "advanced-circuit",   amount = 6},
         }
     elseif name == "buffer" then
         return {
             {type = "item", name = "py-warehouse-basic", amount = 1},
             {type = "item", name = "buffer-chest",       amount = 1},
             {type = "item", name = "iron-plate",         amount = 15},
-            {type = "item", name = "advanced-circuit",   amount = 6}
+            {type = "item", name = "advanced-circuit",   amount = 6},
         }
     else
         return {
             {type = "item", name = "steel-plate",  amount = 60},
             {type = "item", name = "iron-plate",   amount = 100},
             {type = "item", name = "stone-brick",  amount = 20},
-            {type = "item", name = "wooden-chest", amount = 15}
+            {type = "item", name = "wooden-chest", amount = 15},
         }
     end
 end
@@ -63,17 +63,17 @@ local function define_warehouse(name, logistics_name)
     local full_name = "py-warehouse-" .. name
 
     local recipe =
-        RECIPE {
+        RECIPE{
             type = "recipe",
             name = full_name,
             enabled = false,
             ingredients = get_ingredients(logistics_name),
             results = {
-                {type = "item", name = full_name, amount = 1}
-            }
+                {type = "item", name = full_name, amount = 1},
+            },
         }
 
-    ITEM {
+    ITEM{
         type = "item",
         name = full_name,
         icon = "__pyindustrygraphics__/graphics/icons/containers/warehouse-" .. name .. ".png",
@@ -82,11 +82,11 @@ local function define_warehouse(name, logistics_name)
         subgroup = "py-containers-warehouse",
         order = entity_type .. ((name == "buffer" and "-d") or (name == "requester" and "-e") or "-c") .. "[" .. full_name .. "]",
         place_result = full_name,
-        stack_size = 10
+        stack_size = 10,
     }
 
     local entity =
-        ENTITY {
+        ENTITY{
             type                      = entity_type,
             name                      = full_name,
             icon                      = "__pyindustrygraphics__/graphics/icons/containers/warehouse-" .. name .. ".png",
@@ -103,8 +103,8 @@ local function define_warehouse(name, logistics_name)
             resistances               = {
                 {
                     type = "fire",
-                    percent = 90
-                }
+                    percent = 90,
+                },
             },
             collision_box             = {{-2.7, -2.7}, {2.7, 2.7}},
             selection_box             = {{-3.0, -3.0}, {3.0, 3.0}},
@@ -121,9 +121,9 @@ local function define_warehouse(name, logistics_name)
             circuit_wire_max_distance = 9,
             --circuit_connector         = {circuit_connector_definitions["py-warehouse"]},
             circuit_connector         = {{
-                points = connectors.points {-0.1, -2.75},
-                sprites = connectors.sprites({0, -2.4}),
-            }}
+                points = connectors.points{-0.1, -2.75},
+                sprites = connectors.sprites{0, -2.4},
+            }},
         }
 
     if logistics_name then

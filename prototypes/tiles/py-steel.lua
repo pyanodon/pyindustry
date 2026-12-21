@@ -1,5 +1,5 @@
 if mods.pyrawores and mods.pypetroleumhandling then
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "py-steel",
         categories = {"casting"},
@@ -7,33 +7,33 @@ if mods.pyrawores and mods.pypetroleumhandling then
         ingredients = {
             {type = "fluid", name = "molten-steel",   amount = 10},
             {type = "fluid", name = "hot-air",        amount = 5},
-            {type = "item",  name = "small-parts-01", amount = 1}
+            {type = "item",  name = "small-parts-01", amount = 1},
         },
         results = {
-            {type = "item", name = "py-steel", amount = 2}
+            {type = "item", name = "py-steel", amount = 2},
         },
         requester_paste_multiplier = 4,
-        energy_required = 0.5
+        energy_required = 0.5,
     }:add_unlock("py-asphalt-mk02")
 else
-    RECIPE {
+    RECIPE{
         type = "recipe",
         name = "py-steel",
         categories = {"crafting"},
         enabled = false,
         ingredients = {
             {type = "item", name = "steel-plate", amount = 2},
-            {type = "item", name = "iron-stick",  amount = 1}
+            {type = "item", name = "iron-stick",  amount = 1},
         },
         results = {
-            {type = "item", name = "py-steel", amount = 1}
+            {type = "item", name = "py-steel", amount = 1},
         },
         requester_paste_multiplier = 4,
-        energy_required = 0.5
+        energy_required = 0.5,
     }:add_unlock("py-asphalt-mk02")
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "py-steel",
     icon = "__pyindustrygraphics__/graphics/icons/py-steel.png",
@@ -42,10 +42,10 @@ ITEM {
     subgroup = "py-tiles",
     order = "a-steel-oxide",
     stack_size = 1000,
-    place_as_tile = {result = "py-steel", condition_size = 1, condition = {layers = {water_tile = true}}}
+    place_as_tile = {result = "py-steel", condition_size = 1, condition = {layers = {water_tile = true}}},
 }
 
-TILE {
+TILE{
     type = "tile",
     name = "py-steel",
     needs_correction = false,
@@ -60,34 +60,34 @@ TILE {
         {
             filename = "__pyindustrygraphics__/sounds/iron-foot-01.ogg",
             volume = 0.3,
-            speed = 1.2
+            speed = 1.2,
         },
         {
             filename = "__pyindustrygraphics__/sounds/iron-foot-02.ogg",
             volume = 0.3,
-            speed = 1.2
+            speed = 1.2,
         },
         {
             filename = "__pyindustrygraphics__/sounds/iron-foot-03.ogg",
             volume = 0.3,
-            speed = 1.2
+            speed = 1.2,
         },
         {
             filename = "__pyindustrygraphics__/sounds/iron-foot-04.ogg",
             volume = 0.3,
-            speed = 1.2
-        }
+            speed = 1.2,
+        },
     },
     map_color = {r = 0, g = 0, b = 0, a = 1},
     absorptions_per_second = {pollution = 0},
     vehicle_friction_modifier = 0.6,
     variants = {
-        transition = table.deepcopy(TILE("concrete").variants--[[@as data.TileTransitionsVariants]].transition),
+        transition = table.deepcopy(TILE("concrete").variants --[[@as data.TileTransitionsVariants]].transition),
         material_background =
         {
             picture = "__pyindustrygraphics__/graphics/tiles/py-steel/py-steel.png",
             count = 1,
-            scale = 0.5
-        }
-    }
+            scale = 0.5,
+        },
+    },
 }

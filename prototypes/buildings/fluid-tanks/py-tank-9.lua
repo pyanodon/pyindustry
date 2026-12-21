@@ -1,20 +1,20 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-tank-9",
     energy_required = 5,
     enabled = false,
     ingredients = {
-        {type = "item", name = "py-tank-5", amount = 1},
-        {type = "item", name = "py-tank-3", amount = 1},
-        {type = "item", name = "iron-plate",   amount = 40},
-        {type = "item", name = "steel-plate",  amount = 50},
+        {type = "item", name = "py-tank-5",   amount = 1},
+        {type = "item", name = "py-tank-3",   amount = 1},
+        {type = "item", name = "iron-plate",  amount = 40},
+        {type = "item", name = "steel-plate", amount = 50},
     },
     results = {
-        {type = "item", name = "py-tank-9", amount = 1}
-    }
+        {type = "item", name = "py-tank-9", amount = 1},
+    },
 }:add_unlock("py-storage-tanks")
 
-ITEM {
+ITEM{
     type = "item",
     name = "py-tank-9",
     icon = "__pyindustrygraphics__/graphics/icons/py-tank-9.png",
@@ -23,10 +23,10 @@ ITEM {
     subgroup = "py-storage-tanks",
     order = "a-i[py-items]",
     place_result = "py-tank-9",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "storage-tank",
     name = "py-tank-9",
     icon = "__pyindustrygraphics__/graphics/icons/py-tank-9.png",
@@ -49,8 +49,8 @@ ENTITY {
             {position = {1.0, 3.0},   direction = defines.direction.south},
             {position = {-1.0, 3.0},  direction = defines.direction.south},
             {position = {-3.0, 1.0},  direction = defines.direction.west},
-            {position = {-3.0, -1.0}, direction = defines.direction.west}
-        }
+            {position = {-3.0, -1.0}, direction = defines.direction.west},
+        },
     },
     window_bounding_box = {{-0.0, 0.0}, {0.0, 0.0}},
     pictures = {
@@ -61,23 +61,23 @@ ENTITY {
                 frames = 1,
                 width = 252,
                 height = 293,
-                shift = util.by_pixel(14, -33)
-            }
+                shift = util.by_pixel(14, -33),
+            },
         },
         fluid_background = py.empty_image(),
         window_background = py.empty_image(),
         flow_sprite = py.empty_image(),
-        gas_flow = py.empty_image()
+        gas_flow = py.empty_image(),
     },
     flow_length_in_ticks = 360,
     impact_category = "metal-large",
     working_sound = {
         sound = {
             filename = "__base__/sound/storage-tank.ogg",
-            volume = 0.8
+            volume = 0.8,
         },
         apparent_volume = 1.5,
-        max_sounds_per_prototype = 3
+        max_sounds_per_prototype = 3,
     },
     circuit_wire_max_distance = 9,
     circuit_connector = table.deepcopy(data.raw["storage-tank"]["storage-tank"].circuit_connector),

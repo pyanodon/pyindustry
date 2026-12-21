@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-underflow-valve",
     energy_required = 2,
@@ -7,14 +7,14 @@ RECIPE {
         {type = "item", name = "electronic-circuit", amount = 1},
         {type = "item", name = "steel-plate",        amount = 1},
         {type = "item", name = "iron-gear-wheel",    amount = 1},
-        {type = "item", name = "pipe",               amount = 1}
+        {type = "item", name = "pipe",               amount = 1},
     },
     results = {
-        {type = "item", name = "py-underflow-valve", amount = 1}
-    }
+        {type = "item", name = "py-underflow-valve", amount = 1},
+    },
 }:add_unlock("fluid-handling")
 
-ITEM {
+ITEM{
     type = "item",
     name = "py-underflow-valve",
     icon = "__pyindustrygraphics__/graphics/icons/underflow-valve.png",
@@ -23,10 +23,10 @@ ITEM {
     subgroup = "py-pipes",
     order = "pipe[niobium]-flow-c",
     place_result = "py-underflow-valve",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     name = "py-underflow-valve",
     type = "valve",
     mode = "top-up",
@@ -50,14 +50,14 @@ ENTITY {
             {
                 position = {0, 0},
                 direction = defines.direction.north,
-                flow_direction = "input-output"
+                flow_direction = "input-output",
             },
             {
                 position = {0, -0},
                 direction = defines.direction.south,
-                flow_direction = "output"
-            }
-        }
+                flow_direction = "output",
+            },
+        },
     },
     animations = {
         south = {
@@ -69,7 +69,7 @@ ENTITY {
                     height = 128,
                     shift = util.by_pixel(0, -16),
                     scale = 0.5,
-                    x = 64 * 0
+                    x = 64 * 0,
                 },
                 {
                     filename = "__pyindustrygraphics__/graphics/entity/py-valves/underflow-valve-shadow.png",
@@ -79,9 +79,9 @@ ENTITY {
                     height = 48,
                     shift = util.by_pixel(14, -0),
                     scale = 0.5,
-                    x = 64 * 0
-                }
-            }
+                    x = 64 * 0,
+                },
+            },
         },
         west = {
             layers = {
@@ -92,7 +92,7 @@ ENTITY {
                     height = 128,
                     shift = util.by_pixel(0, -16),
                     scale = 0.5,
-                    x = 64 * 1
+                    x = 64 * 1,
                 },
                 {
                     filename = "__pyindustrygraphics__/graphics/entity/py-valves/underflow-valve-shadow.png",
@@ -102,9 +102,9 @@ ENTITY {
                     height = 48,
                     shift = util.by_pixel(14, -0),
                     scale = 0.5,
-                    x = 64 * 1
-                }
-            }
+                    x = 64 * 1,
+                },
+            },
         },
         north = {
             layers = {
@@ -115,7 +115,7 @@ ENTITY {
                     height = 128,
                     shift = util.by_pixel(0, -16),
                     scale = 0.5,
-                    x = 64 * 2
+                    x = 64 * 2,
                 },
                 {
                     filename = "__pyindustrygraphics__/graphics/entity/py-valves/underflow-valve-shadow.png",
@@ -125,9 +125,9 @@ ENTITY {
                     height = 48,
                     shift = util.by_pixel(14, -0),
                     scale = 0.5,
-                    x = 64 * 0
-                }
-            }
+                    x = 64 * 0,
+                },
+            },
         },
         east = {
             layers = {
@@ -138,7 +138,7 @@ ENTITY {
                     height = 128,
                     shift = util.by_pixel(0, -16),
                     scale = 0.5,
-                    x = 64 * 3
+                    x = 64 * 3,
                 },
                 {
                     filename = "__pyindustrygraphics__/graphics/entity/py-valves/underflow-valve-shadow.png",
@@ -148,9 +148,9 @@ ENTITY {
                     height = 48,
                     shift = util.by_pixel(14, -0),
                     scale = 0.5,
-                    x = 64 * 1
-                }
-            }
+                    x = 64 * 1,
+                },
+            },
         },
     },
 }

@@ -1,4 +1,4 @@
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "py-recharge-station-mk01",
     energy_required = 0.5,
@@ -7,14 +7,14 @@ RECIPE {
         {type = "item", name = "steel-plate",        amount = 20},
         {type = "item", name = "copper-plate",       amount = 15},
         {type = "item", name = "copper-cable",       amount = 30},
-        {type = "item", name = "electronic-circuit", amount = 10}
+        {type = "item", name = "electronic-circuit", amount = 10},
     },
     results = {
-        {type = "item", name = "py-recharge-station-mk01", amount = 1}
-    }
+        {type = "item", name = "py-recharge-station-mk01", amount = 1},
+    },
 }:add_unlock("construction-robotics")
 
-ITEM {
+ITEM{
     type = "item",
     name = "py-recharge-station-mk01",
     icon = "__pyindustrygraphics__/graphics/icons/py-recharge-station-mk01.png",
@@ -23,10 +23,10 @@ ITEM {
     subgroup = "py-stations",
     order = "a",
     place_result = "py-recharge-station-mk01",
-    stack_size = 10
+    stack_size = 10,
 }
 
-ENTITY {
+ENTITY{
     type = "roboport",
     name = "py-recharge-station-mk01",
     icon = "__pyindustrygraphics__/graphics/icons/py-recharge-station-mk01.png",
@@ -44,7 +44,7 @@ ENTITY {
         type = "electric",
         usage_priority = "primary-input",
         input_flow_limit = "25000kW",
-        buffer_capacity = "300MJ"
+        buffer_capacity = "300MJ",
     },
     recharge_minimum = "60MJ",
     energy_usage = "50kW",
@@ -58,7 +58,7 @@ ENTITY {
     stationing_offset = {0, 0},
     charging_offsets =
     {
-        {-0.5, -2.5}, {0.5, -2.5}, {-0.5, 2.5}, {0.5, 2.5}, {-2.5, 0}, {2.5, 0}
+        {-0.5, -2.5}, {0.5, -2.5}, {-0.5, 2.5}, {0.5, 2.5}, {-2.5, 0}, {2.5, 0},
     },
     base_animation =
     {
@@ -69,7 +69,7 @@ ENTITY {
         frame_count = 100,
         shift = util.by_pixel(0, -64),
         animation_speed = 0.5,
-        allow_reducing_frames = true
+        allow_reducing_frames = true,
     },
     base =
     {
@@ -105,7 +105,7 @@ ENTITY {
         frame_count = 16,
         shift = util.by_pixel(-1, -21),
         scale = 0.5,
-        animation_speed = 0.5
+        animation_speed = 0.5,
     },
     recharging_light = {intensity = 0.4, size = 5},
     request_to_open_door_timeout = 15,

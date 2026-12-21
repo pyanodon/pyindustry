@@ -11,8 +11,8 @@ local function make_shadow(image)
     return {
         layers = {
             shadow,
-            image
-        }
+            image,
+        },
     }
 end
 
@@ -31,152 +31,152 @@ end
 
 local function py_pipepictures()
     return {
-        straight_vertical_single = make_shadow {
+        straight_vertical_single = make_shadow{
             filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-straight-vertical-single.png",
             priority = "extra-high",
             width = 128,
             height = 128,
-            scale = 0.5
+            scale = 0.5,
         },
-        straight_vertical = make_shadow {
+        straight_vertical = make_shadow{
             filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-straight-vertical.png",
             priority = "extra-high",
             width = 128,
             height = 128,
-            scale = 0.5
+            scale = 0.5,
         },
-        straight_vertical_window = make_shadow {
+        straight_vertical_window = make_shadow{
             filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-straight-vertical-window.png",
             priority = "extra-high",
             width = 128,
             height = 128,
-            scale = 0.5
+            scale = 0.5,
         },
-        straight_horizontal_window = make_shadow {
+        straight_horizontal_window = make_shadow{
             filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-straight-horizontal-window.png",
             priority = "extra-high",
             width = 128,
             height = 128,
-            scale = 0.5
+            scale = 0.5,
         },
-        straight_horizontal = make_shadow {
+        straight_horizontal = make_shadow{
             filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-straight-horizontal.png",
             priority = "extra-high",
             width = 128,
             height = 128,
-            scale = 0.5
+            scale = 0.5,
         },
-        corner_up_right = make_shadow {
+        corner_up_right = make_shadow{
             filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-corner-up-right.png",
             priority = "extra-high",
             width = 128,
             height = 128,
-            scale = 0.5
+            scale = 0.5,
         },
-        corner_up_left = make_shadow {
+        corner_up_left = make_shadow{
             filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-corner-up-left.png",
             priority = "extra-high",
             width = 128,
             height = 128,
-            scale = 0.5
+            scale = 0.5,
         },
-        corner_down_right = make_shadow {
+        corner_down_right = make_shadow{
             filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-corner-down-right.png",
             priority = "extra-high",
             width = 128,
             height = 128,
-            scale = 0.5
+            scale = 0.5,
         },
-        corner_down_left = make_shadow {
+        corner_down_left = make_shadow{
             filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-corner-down-left.png",
             priority = "extra-high",
             width = 128,
             height = 128,
-            scale = 0.5
+            scale = 0.5,
         },
-        t_up = make_shadow {
+        t_up = make_shadow{
             filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-t-up.png",
             priority = "extra-high",
             width = 128,
             height = 128,
-            scale = 0.5
+            scale = 0.5,
         },
-        t_down = make_shadow {
+        t_down = make_shadow{
             filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-t-down.png",
             priority = "extra-high",
             width = 128,
             height = 128,
-            scale = 0.5
+            scale = 0.5,
         },
-        t_right = make_shadow {
+        t_right = make_shadow{
             filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-t-right.png",
             priority = "extra-high",
             width = 128,
             height = 128,
-            scale = 0.5
+            scale = 0.5,
         },
-        t_left = make_shadow {
+        t_left = make_shadow{
             filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-t-left.png",
             priority = "extra-high",
             width = 128,
             height = 128,
-            scale = 0.5
+            scale = 0.5,
         },
-        cross = make_shadow {
+        cross = make_shadow{
             filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-cross.png",
             priority = "extra-high",
             width = 128,
             height = 128,
-            scale = 0.5
+            scale = 0.5,
         },
-        ending_up = make_shadow {
+        ending_up = make_shadow{
             filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-ending-up.png",
             priority = "extra-high",
             width = 128,
             height = 128,
-            scale = 0.5
+            scale = 0.5,
         },
-        ending_down = make_shadow {
+        ending_down = make_shadow{
             filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-ending-down.png",
             priority = "extra-high",
             width = 128,
             height = 128,
-            scale = 0.5
+            scale = 0.5,
         },
-        ending_right = make_shadow {
+        ending_right = make_shadow{
             filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-ending-right.png",
             priority = "extra-high",
             width = 128,
             height = 128,
-            scale = 0.5
+            scale = 0.5,
         },
-        ending_left = make_shadow {
+        ending_left = make_shadow{
             filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-ending-left.png",
             priority = "extra-high",
             width = 128,
             height = 128,
-            scale = 0.5
+            scale = 0.5,
         },
         horizontal_window_background = {
             filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-horizontal-window-background.png",
             priority = "extra-high",
             width = 128,
             height = 128,
-            scale = 0.5
+            scale = 0.5,
         },
         vertical_window_background = {
             filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-vertical-window-background.png",
             priority = "extra-high",
             width = 128,
             height = 128,
-            scale = 0.5
+            scale = 0.5,
         },
         fluid_background = {
             filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/fluid-background.png",
             priority = "extra-high",
             width = 64,
             height = 40,
-            scale = 0.5
+            scale = 0.5,
         },
         low_temperature_flow = {
             filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/steam.png",
@@ -215,7 +215,7 @@ local function py_pipecoverspictures()
                     priority = "extra-high",
                     width = 128,
                     height = 128,
-                    scale = 0.5
+                    scale = 0.5,
                 },
                 {
                     filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-cover-north-shadow.png",
@@ -223,9 +223,9 @@ local function py_pipecoverspictures()
                     width = 128,
                     height = 128,
                     scale = 0.5,
-                    draw_as_shadow = true
-                }
-            }
+                    draw_as_shadow = true,
+                },
+            },
         },
         east = {
             layers = {
@@ -234,7 +234,7 @@ local function py_pipecoverspictures()
                     priority = "extra-high",
                     width = 128,
                     height = 128,
-                    scale = 0.5
+                    scale = 0.5,
                 },
                 {
                     filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-cover-east-shadow.png",
@@ -242,9 +242,9 @@ local function py_pipecoverspictures()
                     width = 128,
                     height = 128,
                     scale = 0.5,
-                    draw_as_shadow = true
-                }
-            }
+                    draw_as_shadow = true,
+                },
+            },
         },
         south = {
             layers = {
@@ -253,7 +253,7 @@ local function py_pipecoverspictures()
                     priority = "extra-high",
                     width = 128,
                     height = 128,
-                    scale = 0.5
+                    scale = 0.5,
                 },
                 {
                     filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-cover-south-shadow.png",
@@ -261,9 +261,9 @@ local function py_pipecoverspictures()
                     width = 128,
                     height = 128,
                     scale = 0.5,
-                    draw_as_shadow = true
-                }
-            }
+                    draw_as_shadow = true,
+                },
+            },
         },
         west = {
             layers = {
@@ -272,7 +272,7 @@ local function py_pipecoverspictures()
                     priority = "extra-high",
                     width = 128,
                     height = 128,
-                    scale = 0.5
+                    scale = 0.5,
                 },
                 {
                     filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-cover-west-shadow.png",
@@ -280,32 +280,32 @@ local function py_pipecoverspictures()
                     width = 128,
                     height = 128,
                     scale = 0.5,
-                    draw_as_shadow = true
-                }
-            }
-        }
+                    draw_as_shadow = true,
+                },
+            },
+        },
     }
 end
 
 --NIOBIUM PIPES
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "niobium-pipe",
     enabled = false,
     energy_required = 2,
     ingredients = {
-        {type = "item", name = "copper-plate", amount = 1} --pycoal niobium-plate
+        {type = "item", name = "copper-plate", amount = 1}, --pycoal niobium-plate
     },
     results = {
-        {type = "item", name = "niobium-pipe", amount = 2}
-    }
-}:add_unlock {"py-storage-tanks"}
+        {type = "item", name = "niobium-pipe", amount = 2},
+    },
+}:add_unlock{"py-storage-tanks"}
 
 if mods.pycoalprocessing then
     RECIPE("niobium-pipe"):replace_ingredient_unsafe("copper-plate", "niobium-plate")
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "niobium-pipe",
     icon = "__pyindustrygraphics__/graphics/icons/niobium-pipe.png",
@@ -314,29 +314,29 @@ ITEM {
     subgroup = "py-pipes",
     order = "pipe[niobium]a",
     place_result = "niobium-pipe",
-    stack_size = 100
+    stack_size = 100,
 }
 
 --NIOBIUM PIPES TO GROUND
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "niobium-pipe-to-ground",
     enabled = false,
     energy_required = 2,
     ingredients = {
         {type = "item", name = "niobium-pipe", amount = 10},
-        {type = "item", name = "copper-plate", amount = 1} --pycoal niobium-plate
+        {type = "item", name = "copper-plate", amount = 1}, --pycoal niobium-plate
     },
     results = {
-        {type = "item", name = "niobium-pipe-to-ground", amount = 2}
-    }
-}:add_unlock {"py-storage-tanks"}
+        {type = "item", name = "niobium-pipe-to-ground", amount = 2},
+    },
+}:add_unlock{"py-storage-tanks"}
 
 if mods.pycoalprocessing then
     RECIPE("niobium-pipe-to-ground"):replace_ingredient_unsafe("copper-plate", "niobium-plate")
 end
 
-ITEM {
+ITEM{
     type = "item",
     name = "niobium-pipe-to-ground",
     icon = "__pyindustrygraphics__/graphics/icons/niobium-pipe-to-ground.png",
@@ -345,7 +345,7 @@ ITEM {
     subgroup = "py-pipes",
     order = "pipe[niobium]b",
     place_result = "niobium-pipe-to-ground",
-    stack_size = 50
+    stack_size = 50,
 }
 
 local recipes = {
@@ -356,7 +356,7 @@ local recipes = {
     "nmf-mk01",
     "py-heat-exchanger",
     "py-turbine",
-    "science-coating"
+    "science-coating",
 }
 for _, recipe_name in pairs(recipes) do
     RECIPE(recipe_name):replace_ingredient("pipe", "niobium-pipe")
@@ -366,7 +366,7 @@ data.raw["utility-constants"].default.default_pipeline_extent = 640
 data.raw.pipe.pipe.fluid_box.max_pipeline_extent = 320
 data.raw["pipe-to-ground"]["pipe-to-ground"].fluid_box.max_pipeline_extent = 320
 
-ENTITY {
+ENTITY{
     type = "pipe",
     name = "niobium-pipe",
     icon = "__pyindustrygraphics__/graphics/icons/niobium-pipe.png",
@@ -374,7 +374,7 @@ ENTITY {
     flags = {"placeable-neutral", "player-creation"},
     minable = {
         mining_time = 0.1,
-        result = "niobium-pipe"
+        result = "niobium-pipe",
     },
     max_health = 100,
     corpse = "small-remnants",
@@ -397,47 +397,47 @@ ENTITY {
             {
                 position = {0, -0},
                 direction = defines.direction.north,
-                connection_category = NIOBIUM_CONNECTION_CATEGORY
+                connection_category = NIOBIUM_CONNECTION_CATEGORY,
             },
             {
                 position = {0, 0},
                 direction = defines.direction.east,
-                connection_category = NIOBIUM_CONNECTION_CATEGORY
+                connection_category = NIOBIUM_CONNECTION_CATEGORY,
             },
             {
                 position = {0, 0},
                 direction = defines.direction.south,
-                connection_category = NIOBIUM_CONNECTION_CATEGORY
+                connection_category = NIOBIUM_CONNECTION_CATEGORY,
             },
             {
                 position = {-0, 0},
                 direction = defines.direction.west,
-                connection_category = NIOBIUM_CONNECTION_CATEGORY
-            }
+                connection_category = NIOBIUM_CONNECTION_CATEGORY,
+            },
         },
         hide_connection_info = true,
-        max_pipeline_extent = 640
+        max_pipeline_extent = 640,
     },
     pictures = py_pipepictures(),
     circuit_connector = circuit_connector_definitions.create_vector(
         universal_connector_template,
         {
-            { variation = 21, main_offset = util.by_pixel(-2.875,      -7), shadow_offset = util.by_pixel(-2.875,      -7), show_shadow = true },
-            { variation = 20, main_offset = util.by_pixel(3.5,         -6), shadow_offset = util.by_pixel( 3.5,        -6), show_shadow = true },
-            { variation =  6, main_offset = util.by_pixel(5.75,        -3), shadow_offset = util.by_pixel( 5.75,       -3), show_shadow = true },
-            { variation = 17, main_offset = util.by_pixel(0.5,     -6.125), shadow_offset = util.by_pixel( 0.5,    -6.125), show_shadow = true },
-            { variation =  8, main_offset = util.by_pixel(-0.125, -13.375), shadow_offset = util.by_pixel(-0.125, -13.375), show_shadow = true },
-            { variation = 20, main_offset = util.by_pixel(3.5,         -6), shadow_offset = util.by_pixel( 3.5,        -6), show_shadow = true },
-            { variation = 16, main_offset = util.by_pixel(-4.375,    2.75), shadow_offset = util.by_pixel(-4.375,    2.75), show_shadow = true },
-            { variation =  6, main_offset = util.by_pixel(7,       -2.125), shadow_offset = util.by_pixel( 7,      -2.125), show_shadow = true },
-            { variation = 18, main_offset = util.by_pixel(-4.375,   -1.25), shadow_offset = util.by_pixel(-4.375,   -1.25), show_shadow = true },
-            { variation = 19, main_offset = util.by_pixel(-0.375,   -5.75), shadow_offset = util.by_pixel(-0.375,   -5.75), show_shadow = true },
-            { variation = 18, main_offset = util.by_pixel(-4.375,   -1.25), shadow_offset = util.by_pixel(-4.375,   -1.25), show_shadow = true },
-            { variation =  8, main_offset = util.by_pixel(0,      -14.125), shadow_offset = util.by_pixel(0,      -14.125), show_shadow = true },
-            { variation = 32, main_offset = util.by_pixel(-4.5,    -2.625), shadow_offset = util.by_pixel(-4.5,    -2.625), show_shadow = true },
-            { variation = 10, main_offset = util.by_pixel(-6.75,   -6.375), shadow_offset = util.by_pixel(-6.75,   -6.375), show_shadow = true },
-            { variation = 15, main_offset = util.by_pixel(0.75,    -0.125), shadow_offset = util.by_pixel( 0.75,   -0.125), show_shadow = true },
-            { variation =  9, main_offset = util.by_pixel(-2.5,        -5), shadow_offset = util.by_pixel(-2.5,        -5), show_shadow = true },
+            {variation = 21, main_offset = util.by_pixel(-2.875, -7),      shadow_offset = util.by_pixel(-2.875, -7),      show_shadow = true},
+            {variation = 20, main_offset = util.by_pixel(3.5, -6),         shadow_offset = util.by_pixel(3.5, -6),         show_shadow = true},
+            {variation = 6,  main_offset = util.by_pixel(5.75, -3),        shadow_offset = util.by_pixel(5.75, -3),        show_shadow = true},
+            {variation = 17, main_offset = util.by_pixel(0.5, -6.125),     shadow_offset = util.by_pixel(0.5, -6.125),     show_shadow = true},
+            {variation = 8,  main_offset = util.by_pixel(-0.125, -13.375), shadow_offset = util.by_pixel(-0.125, -13.375), show_shadow = true},
+            {variation = 20, main_offset = util.by_pixel(3.5, -6),         shadow_offset = util.by_pixel(3.5, -6),         show_shadow = true},
+            {variation = 16, main_offset = util.by_pixel(-4.375, 2.75),    shadow_offset = util.by_pixel(-4.375, 2.75),    show_shadow = true},
+            {variation = 6,  main_offset = util.by_pixel(7, -2.125),       shadow_offset = util.by_pixel(7, -2.125),       show_shadow = true},
+            {variation = 18, main_offset = util.by_pixel(-4.375, -1.25),   shadow_offset = util.by_pixel(-4.375, -1.25),   show_shadow = true},
+            {variation = 19, main_offset = util.by_pixel(-0.375, -5.75),   shadow_offset = util.by_pixel(-0.375, -5.75),   show_shadow = true},
+            {variation = 18, main_offset = util.by_pixel(-4.375, -1.25),   shadow_offset = util.by_pixel(-4.375, -1.25),   show_shadow = true},
+            {variation = 8,  main_offset = util.by_pixel(0, -14.125),      shadow_offset = util.by_pixel(0, -14.125),      show_shadow = true},
+            {variation = 32, main_offset = util.by_pixel(-4.5, -2.625),    shadow_offset = util.by_pixel(-4.5, -2.625),    show_shadow = true},
+            {variation = 10, main_offset = util.by_pixel(-6.75, -6.375),   shadow_offset = util.by_pixel(-6.75, -6.375),   show_shadow = true},
+            {variation = 15, main_offset = util.by_pixel(0.75, -0.125),    shadow_offset = util.by_pixel(0.75, -0.125),    show_shadow = true},
+            {variation = 9,  main_offset = util.by_pixel(-2.5, -5),        shadow_offset = util.by_pixel(-2.5, -5),        show_shadow = true},
         }
     ),
     circuit_wire_max_distance = 9,
@@ -445,17 +445,17 @@ ENTITY {
         sound = {
             {
                 filename = "__base__/sound/pipe.ogg",
-                volume = 0.65
-            }
+                volume = 0.65,
+            },
         },
         match_volume_to_activity = true,
-        max_sounds_per_prototype = 3
+        max_sounds_per_prototype = 3,
     },
     horizontal_window_bounding_box = {{-0.3125, -0.25}, {0.3125, 0.25}},
-    vertical_window_bounding_box = {{-0.28125, -0.46875}, {0.03125, 0.125}}
+    vertical_window_bounding_box = {{-0.28125, -0.46875}, {0.03125, 0.125}},
 }
 
-ENTITY {
+ENTITY{
     type = "pipe-to-ground",
     name = "niobium-pipe-to-ground",
     icon = "__pyindustrygraphics__/graphics/icons/niobium-pipe-to-ground.png",
@@ -467,12 +467,12 @@ ENTITY {
     resistances = {
         {
             type = "fire",
-            percent = 90
+            percent = 90,
         },
         {
             type = "impact",
             percent = 60,
-        }
+        },
     },
     fast_replaceable_group = "pipe",
     collision_box = {{-0.29, -0.29}, {0.29, 0.2}},
@@ -484,48 +484,48 @@ ENTITY {
             {
                 position = {0, -0},
                 direction = defines.direction.north,
-                connection_category = NIOBIUM_CONNECTION_CATEGORY
+                connection_category = NIOBIUM_CONNECTION_CATEGORY,
             },
             {
                 position = {0, 0},
                 direction = defines.direction.south,
                 connection_type = "underground",
                 max_underground_distance = 32,
-                connection_category = NIOBIUM_CONNECTION_CATEGORY
-            }
+                connection_category = NIOBIUM_CONNECTION_CATEGORY,
+            },
         },
         hide_connection_info = true,
-        max_pipeline_extent = 640
+        max_pipeline_extent = 640,
     },
     pictures = {
-        north = make_shadow {
+        north = make_shadow{
             filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-to-ground-up.png",
             priority = "extra-high",
             width = 128,
             height = 128,
-            scale = 0.5
+            scale = 0.5,
         },
-        south = make_shadow {
+        south = make_shadow{
             filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-to-ground-down.png",
             priority = "extra-high",
             width = 128,
             height = 128,
-            scale = 0.5
+            scale = 0.5,
         },
-        west = make_shadow {
+        west = make_shadow{
             filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-to-ground-left.png",
             priority = "extra-high",
             width = 128,
             height = 128,
-            scale = 0.5
+            scale = 0.5,
         },
-        east = make_shadow {
+        east = make_shadow{
             filename = "__pyindustrygraphics__/graphics/entity/niobium-pipe/pipe-to-ground-right.png",
             priority = "extra-high",
             width = 128,
             height = 128,
-            scale = 0.5
-        }
+            scale = 0.5,
+        },
     },
     visualization = {
         north = {
@@ -534,7 +534,7 @@ ENTITY {
             x = 64,
             size = 64,
             scale = 0.5,
-            flags = {"icon"}
+            flags = {"icon"},
         },
         south = {
             filename = "__base__/graphics/entity/pipe-to-ground/visualization.png",
@@ -542,7 +542,7 @@ ENTITY {
             x = 192,
             size = 64,
             scale = 0.5,
-            flags = {"icon"}
+            flags = {"icon"},
         },
         west = {
             filename = "__base__/graphics/entity/pipe-to-ground/visualization.png",
@@ -550,7 +550,7 @@ ENTITY {
             x = 256,
             size = 64,
             scale = 0.5,
-            flags = {"icon"}
+            flags = {"icon"},
         },
         east = {
             filename = "__base__/graphics/entity/pipe-to-ground/visualization.png",
@@ -558,16 +558,16 @@ ENTITY {
             x = 128,
             size = 64,
             scale = 0.5,
-            flags = {"icon"}
+            flags = {"icon"},
         },
     },
     circuit_connector = circuit_connector_definitions.create_vector(
         universal_connector_template,
         {
-            { variation = 17, main_offset = util.by_pixel(-2.375,  -6.625), shadow_offset = util.by_pixel(-2.375,  -6.625), show_shadow = true },
-            { variation = 16, main_offset = util.by_pixel(4, -1.625), shadow_offset = util.by_pixel(4, -1.625), show_shadow = true },
-            { variation = 20, main_offset = util.by_pixel(2.125,  -4.25), shadow_offset = util.by_pixel(2.125,  -4.25), show_shadow = true },
-            { variation = 19, main_offset = util.by_pixel(0.125,  1.625), shadow_offset = util.by_pixel(0.125, 1.625), show_shadow = true },
+            {variation = 17, main_offset = util.by_pixel(-2.375, -6.625),  shadow_offset = util.by_pixel(-2.375, -6.625),  show_shadow = true},
+            {variation = 16, main_offset = util.by_pixel(4, -1.625),       shadow_offset = util.by_pixel(4, -1.625),       show_shadow = true},
+            {variation = 20, main_offset = util.by_pixel(2.125, -4.25),    shadow_offset = util.by_pixel(2.125, -4.25),    show_shadow = true},
+            {variation = 19, main_offset = util.by_pixel(0.125, 1.625),    shadow_offset = util.by_pixel(0.125, 1.625),    show_shadow = true},
         }
     ),
     circuit_wire_max_distance = 9,
