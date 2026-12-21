@@ -69,6 +69,7 @@ ENTITY {
         frame_count = 100,
         shift = util.by_pixel(0, -64),
         animation_speed = 0.5,
+        allow_reducing_frames = true
     },
     base =
     {

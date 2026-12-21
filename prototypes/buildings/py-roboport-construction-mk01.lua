@@ -99,6 +99,7 @@ ENTITY {
                 frame_count = 50,
                 animation_speed = 0.3,
                 shift = util.by_pixel(0, -96),
+                allow_reducing_frames = true
             },
             {
                 filename = "__pyindustrygraphics__/graphics/entity/py-zone-extender/sh.png",
@@ -110,6 +111,7 @@ ENTITY {
                 draw_as_shadow = true,
                 animation_speed = 0.3,
                 shift = util.by_pixel(16, 0),
+                allow_reducing_frames = true
             },
             {
                 filename = "__pyindustrygraphics__/graphics/entity/py-zone-extender/ao.png",
@@ -120,6 +122,7 @@ ENTITY {
                 frame_count = 50,
                 animation_speed = 0.3,
                 shift = util.by_pixel(0, -80),
+                allow_reducing_frames = true
             },
             {
                 filename = "__pyindustrygraphics__/graphics/entity/py-zone-extender/l.png",
@@ -132,6 +135,7 @@ ENTITY {
                 draw_as_glow = true,
                 tint = {r = 1.0, g = 1.0, b = 0.0, a = 0.8},
                 shift = util.by_pixel(0, -96),
+                allow_reducing_frames = true
             },
         }
 

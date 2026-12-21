@@ -16,6 +16,9 @@ Date: ???
   Changes:
     - Made bots tall
     - Updated RU locale (thanks, Astorin!)
+    - Updated pY logistic container orders to match vanilla (thanks, Spunk42!) Resolves https://github.com/pyanodon/pybugreports/issues/1279
+    - Added allow_reducing_frames to applicable machine animations (thanks, Dice-Sensei!)
+    - Added circuit connections to niobium pipe to grounds. Resolves https://github.com/pyanodon/pybugreports/issues/1511
 ---------------------------------------------------------------------------------------------------
 Version: 3.1.6
 Date: 2026-10-06

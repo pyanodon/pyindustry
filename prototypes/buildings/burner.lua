@@ -128,7 +128,8 @@ ENTITY {
                     height = 96,
                     frame_count = 30,
                     animation_speed = 0.5,
-                    shift = {0, -3}
+                    shift = {0, -3},
+                    allow_reducing_frames = true
                 },
                 light = {intensity = 1, size = 1, color = {r = 1.0, g = 1.0, b = 1.0}}
             }
