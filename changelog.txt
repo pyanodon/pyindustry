@@ -8,6 +8,7 @@ Date: ???
     - Added allow_reducing_frames to applicable machine animations (thanks, Dice-Sensei!)
     - Added circuit connections to niobium pipe to grounds. Resolves https://github.com/pyanodon/pybugreports/issues/1511
     - Removed fuel bonuses from rocket fuel and nuclear fuel. Resolves https://github.com/pyanodon/pybugreports/issues/1655
+    - Fixed outdated check valve description. Resolves https://github.com/pyanodon/pybugreports/issues/1618
 ---------------------------------------------------------------------------------------------------
 Version: 3.1.6
 Date: 2026-10-06
