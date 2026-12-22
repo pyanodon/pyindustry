@@ -60,6 +60,9 @@ ENTITY("locomotive").fast_replaceable_group = "locomotive"
 ENTITY("cargo-wagon").fast_replaceable_group = "cargo-wagon"
 ENTITY("fluid-wagon").fast_replaceable_group = "fluid-wagon"
 
+ITEM("rocket-fuel"):set_fields{fuel_acceleration_multiplier = 1, fuel_top_speed_multiplier = 1, fuel_emissions_multiplier = 1}
+ITEM("nuclear-fuel"):set_fields{fuel_acceleration_multiplier = 1, fuel_top_speed_multiplier = 1, fuel_emissions_multiplier = 1}
+
 TECHNOLOGY("fluid-wagon"):remove_pack("logistic-science-pack")
 TECHNOLOGY("automated-rail-transportation"):remove_pack("logistic-science-pack")
 
